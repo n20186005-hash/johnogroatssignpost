@@ -1,7 +1,7 @@
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import type { Metadata } from 'next';
-import { ORIGIN } from '@/lib/site';
+import { hreflangAlternates, localizedUrl } from '@/lib/site';
 
 export async function generateMetadata({
   params,
@@ -9,19 +9,12 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const baseUrl = ORIGIN;
-  const zhUrl = `${baseUrl}/zh/terms-of-service`;
-  const enUrl = `${baseUrl}/en/terms-of-service`;
-  const selfUrl = locale === 'zh' ? zhUrl : enUrl;
+  const selfUrl = localizedUrl(locale, '/terms-of-service');
 
   return {
     alternates: {
       canonical: selfUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'x-default': zhUrl,
-      },
+      languages: hreflangAlternates('/terms-of-service'),
     },
   };
 }

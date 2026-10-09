@@ -49,7 +49,7 @@ export default function Reviews() {
         </p>
 
         {/* Official Google listing aggregate rating */}
-        <div className="flex justify-center mb-10">
+        <div className="flex flex-col items-center mb-10 gap-2">
           <a
             href={MAPS_SHARE_URL}
             target="_blank"
@@ -89,6 +89,9 @@ export default function Reviews() {
               <polyline points="12 5 19 12 12 19" />
             </svg>
           </a>
+          <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
+            {t('ratingNote')}
+          </p>
         </div>
 
         <div className="grid sm:grid-cols-2 gap-4 sm:gap-6 mb-8">

@@ -6,12 +6,12 @@ import type { Metadata } from 'next';
 import PwaRegister from '@/components/PwaRegister';
 import {
   ATTRACTION_FULL_NAME,
-  ATTRACTION_SHORT_NAME,
   CITY_NAME,
   COUNTRY_NAME,
   GA4_ID,
   HERO_IMG_URL,
-  ORIGIN,
+  hreflangAlternates,
+  localizedUrl,
 } from '@/lib/site';
 
 export function generateStaticParams() {
@@ -25,30 +25,23 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const messages = (await import(`@/messages/${locale}.json`)).default;
-  const baseUrl = ORIGIN;
 
-  const zhUrl = `${baseUrl}/zh`;
-  const enUrl = `${baseUrl}/en`;
-  const selfUrl = locale === 'zh' ? zhUrl : enUrl;
+  const selfUrl = localizedUrl(locale);
 
   return {
-    metadataBase: new URL(baseUrl),
+    metadataBase: new URL(localizedUrl(locale).split(`/${locale}`)[0]),
     title: messages.meta.title,
     description: messages.meta.description,
     alternates: {
       canonical: selfUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'x-default': zhUrl,
-      },
+      languages: hreflangAlternates(),
     },
     openGraph: {
       title: messages.meta.title,
       description: messages.meta.description,
       url: selfUrl,
       siteName: ATTRACTION_FULL_NAME,
-      locale: locale === 'zh' ? 'zh_CN' : 'en_US',
+      locale: locale === 'zh' ? 'zh_CN' : 'en_GB',
       type: 'website',
       images: [
         {

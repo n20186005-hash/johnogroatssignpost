@@ -1,25 +1,20 @@
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import CookieSettingsClient from './CookieSettingsClient';
-import { ORIGIN } from '@/lib/site';
+import { hreflangAlternates, localizedUrl } from '@/lib/site';
 
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const baseUrl = ORIGIN;
-  const zhUrl = `${baseUrl}/zh/cookie-settings`;
-  const enUrl = `${baseUrl}/en/cookie-settings`;
+  const { locale } = await params;
+  const selfUrl = localizedUrl(locale || 'en', '/cookie-settings');
 
   return {
     alternates: {
-      canonical: zhUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'x-default': zhUrl,
-      },
+      canonical: selfUrl,
+      languages: hreflangAlternates('/cookie-settings'),
     },
   };
 }

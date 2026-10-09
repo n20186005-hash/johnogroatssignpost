@@ -15,6 +15,7 @@ import Reviews from '@/components/Reviews';
 import FaqSection from '@/components/FaqSection';
 import MapEmbed from '@/components/MapEmbed';
 import SourcesSection from '@/components/SourcesSection';
+import RelatedGuides from '@/components/RelatedGuides';
 import SeoJsonLd from '@/components/SeoJsonLd';
 import Footer from '@/components/Footer';
 
@@ -49,6 +50,7 @@ export default async function HomePage({
         <FaqSection />
         <MapEmbed />
         <SourcesSection />
+        <RelatedGuides />
       </main>
       <Footer />
     </>

@@ -8,7 +8,7 @@
 // Falls back to the default domain when the variable is not set.
 // ---------------------------------------------------------------------------
 
-export const DOMAIN_DEFAULT = 'johnogroatssignpost.com';
+export const DOMAIN_DEFAULT = 'www.johnogroatssignpost.com';
 
 function resolveDomain(): string {
   const fromEnv = process.env.NEXT_PUBLIC_SITE_DOMAIN?.trim();
@@ -19,6 +19,28 @@ function resolveDomain(): string {
 
 export const DOMAIN_NAME = resolveDomain();
 export const ORIGIN = `https://${DOMAIN_NAME}`;
+
+/**
+ * Build an absolute, canonical URL for a given locale + path.
+ * `path` may be empty (home) or start with a slash (e.g. '/privacy-policy').
+ */
+export function localizedUrl(locale: string, path = ''): string {
+  const clean = path && !path.startsWith('/') ? `/${path}` : path;
+  return `${ORIGIN}/${locale}${clean}`;
+}
+
+/**
+ * hreflang alternates for the sitemap / <head>.
+ * en-GB is the primary (UK) market; zh is the secondary; x-default points
+ * to the English version so international queries land on a real page.
+ */
+export function hreflangAlternates(path = ''): Record<string, string> {
+  return {
+    'en-GB': localizedUrl('en', path),
+    'zh': localizedUrl('zh', path),
+    'x-default': localizedUrl('en', path),
+  };
+}
 
 // Entity variables (see single-attraction SEO binding spec)
 export const ATTRACTION_FULL_NAME = "John o' Groats Signpost";
@@ -33,7 +55,7 @@ export const LONGITUDE = -3.0700246;
 
 // Official Google Maps listing facts (latest verified)
 export const GOOGLE_RATING = 4.5;
-export const GOOGLE_REVIEW_COUNT = 8228;
+export const GOOGLE_REVIEW_COUNT = 8335;
 export const GOOGLE_PLUS_CODE = 'JWVH+JX Wick, United Kingdom';
 
 // Google Maps
