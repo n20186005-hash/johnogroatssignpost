@@ -12,7 +12,15 @@
       "operator": "Northern Lighthouse Board (lighthouse)",
       "access": "A99 to John o’ Groats, then the signed Duncansby Head road",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "The lighthouse began operating in 1924 on the headland above the Pentland Firth. South of it, erosion has cut deep geos into the coast and separated the pointed sea stacks from the mainland.",
+      "photoTip": "At the first open view beyond Geo of Sclaites, use a longer lens to bring the two largest stacks together while staying well back from the cliff edge.",
+      "extraFaq": {
+        "q": "Can I see the stacks from the lighthouse car park?",
+        "a": "Allow for the clifftop walk south of the lighthouse. The car park is the start of the walk."
+      },
+      "stewardship": "The Northern Lighthouse Board operates the lighthouse. Highland Council lists the visitor car park separately.",
+      "routeEnd": "After the sea-stack viewpoint, turn back to the car park along the same clifftop path. Allow time to retrace the route before driving on."
     },
     "zh": {
       "name": "邓肯斯比角",
@@ -22,9 +30,19 @@
       "operator": "北方灯塔委员会（灯塔）",
       "access": "沿 A99 到约翰奥格罗茨，再按路标转入邓肯斯比角公路",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "岬角灯塔于1924年启用，俯瞰彭特兰海峡。灯塔以南，海蚀在海岸切出狭深的岩沟，并将尖锥形海蚀柱与陆地分开。",
+      "photoTip": "越过斯克莱茨岩沟，走到第一处视野开阔的地段，用长焦把两座较大的海蚀柱收入同一画面，取景时远离崖缘。",
+      "extraFaq": {
+        "q": "停车就能看到海蚀柱吗？",
+        "a": "停车处是步道起点。要看海蚀柱，沿灯塔以南的崖顶步道继续走。"
+      },
+      "stewardship": "灯塔由北方灯塔委员会运行，访客停车场则列在高地议会的停车资料中。",
+      "routeEnd": "看完海蚀柱后，沿来时的崖顶步道返回停车处，给折返步行留足时间。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.highland.gov.uk/downloads/file/7013/access-ranger-report-2025",
+    "mapName": "Duncansby Head Lighthouse"
   },
   {
     "slug": "castle-of-mey",
@@ -39,7 +57,15 @@
       "operator": "The Queen Elizabeth Castle of Mey Trust",
       "access": "A836, then the signed castle turnoff",
       "hours": "Seasonal opening. Check the current year’s dates before travelling.",
-      "fee": "Published adult prices are £18.30 for castle and gardens or £11.45 for grounds and garden only. Tickets are sold in the gift shop."
+      "fee": "Published adult prices are £18.30 for castle and gardens or £11.45 for grounds and garden only. Tickets are sold in the gift shop.",
+      "history": "The sixteenth-century castle became the Queen Mother’s Caithness home after she acquired it in 1952. Its towers and projecting turrets contrast with the enclosed walled garden, where the walls shelter planting from the coastal wind.",
+      "photoTip": "From the visitor route outside the castle, frame the towers above the foreground wall. Leave time for the garden paths after the interior visit.",
+      "extraFaq": {
+        "q": "Can I visit just the garden?",
+        "a": "The operator lists a grounds-and-garden ticket separately from its castle ticket. Check the seasonal calendar before driving out to Mey."
+      },
+      "stewardship": "The Queen Elizabeth Castle of Mey Trust provides visitor information for this site.",
+      "routeEnd": "From the rooms, return to the signed outdoor visitor route and compare the flower beds on the sheltered side of the garden walls."
     },
     "zh": {
       "name": "梅伊城堡",
@@ -49,9 +75,19 @@
       "operator": "梅伊城堡信托基金会",
       "access": "走 A836 公路，再按路标转向城堡",
       "hours": "季节性开放，出发前查看本年度开放日期。",
-      "fee": "公布的成人票价为城堡与花园 £18.30，仅游园 £11.45。门票在礼品店购买。"
+      "fee": "公布的成人票价为城堡与花园 £18.30，仅游园 £11.45。门票在礼品店购买。",
+      "history": "这座16世纪的城堡于1952年购入后成为英国王太后在凯斯内斯的居所。城堡外凸的角塔与围墙花园形成对照，花园借石墙遮挡海风。",
+      "photoTip": "在城堡外的访客路线上，以前景石墙衬托塔楼。参观室内之后，再留时间走花园小径。",
+      "extraFaq": {
+        "q": "可以只逛花园吗？",
+        "a": "运营方另设园区与花园票。开车前往梅伊前可先查季节开放日历。"
+      },
+      "stewardship": "梅伊城堡信托基金会提供此处的访客信息。",
+      "routeEnd": "参观城堡房间后，回到有标识的室外访客路线，看看围墙背风一侧的花圃。"
     },
-    "priceSource": "https://www.castleofmey.org.uk/visitor-info/admission-prices"
+    "priceSource": "https://www.castleofmey.org.uk/visitor-info/admission-prices",
+    "stewardshipSource": "https://www.castleofmey.org.uk/visitor-info/opening-times",
+    "mapName": "Castle of Mey"
   },
   {
     "slug": "dunnet-head",
@@ -66,7 +102,15 @@
       "operator": "RSPB (nature reserve)",
       "access": "B855 via Dunnet and Brough",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "The lighthouse above the sandstone cliffs began operating in 1831. The headland marks mainland Great Britain’s northernmost point, and the cliffs form a seabird habitat overlooking the Pentland Firth.",
+      "photoTip": "Take a wide view from a signed viewpoint to show how high the lighthouse stands above the sea. Bring binoculars for birds on the cliff faces.",
+      "extraFaq": {
+        "q": "Is this the same stop as John o’ Groats Signpost?",
+        "a": "They are separate stops. Dunnet Head is the northernmost point, approached via Brough, while the signpost is on the John o’ Groats waterfront."
+      },
+      "stewardship": "The RSPB manages the nature reserve and the Northern Lighthouse Board operates the lighthouse.",
+      "routeEnd": "Return to the parking area before driving back through Brough. Plan Dunnet Bay as a separate stop instead of following the cliffs down to the beach."
     },
     "zh": {
       "name": "邓尼特角",
@@ -76,9 +120,19 @@
       "operator": "英国皇家鸟类保护协会（自然保护区）",
       "access": "经邓尼特与布罗走 B855 公路",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "砂岩海崖上的灯塔于1831年启用。岬角是大不列颠本岛最北端，面向彭特兰海峡的崖壁也是海鸟栖息地。",
+      "photoTip": "从有标识的观景点用广角拍出灯塔高悬海面的感觉。观察崖壁海鸟时，可带望远镜。",
+      "extraFaq": {
+        "q": "这里与约翰奥格罗茨路标是同一站吗？",
+        "a": "这是两处独立景点。邓尼特角是本岛最北端，从布罗前往，路标则位于约翰奥格罗茨滨水区。"
+      },
+      "stewardship": "自然保护区由英国皇家鸟类保护协会管理，灯塔由北方灯塔委员会运行。",
+      "routeEnd": "看完岬角后回到停车处，再驾车经布罗返回。邓尼特湾另作一站，从正式海滩入口前往。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.nlb.org.uk/lighthouses/dunnet-head/",
+    "mapName": "Dunnet Head"
   },
   {
     "slug": "dunnet-bay",
@@ -93,7 +147,15 @@
       "operator": "",
       "access": "A836 beside Dunnet Bay, using the signed beach access near Dunnet",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "The long arc of sand connects the coastal landscapes of Dunnet and Castletown. Behind the beach, windblown sand has formed a line of dunes that gives the bay a distinct profile from the A836.",
+      "photoTip": "Use the shore-facing end of an established dune crossing to photograph the full sweep of the bay. Keep to the crossing while setting up a shot.",
+      "extraFaq": {
+        "q": "Where should I check water quality before visiting?",
+        "a": "Look up Dunnet Bay on SEPA’s bathing-water site and follow the notices displayed at the beach."
+      },
+      "stewardship": "Highland Council lists the Seadrift car park. The Scottish Environment Protection Agency monitors and publishes beach water quality.",
+      "routeEnd": "Before walking farther along the sand, note which dune crossing leads to your parking area. The line of dunes looks similar from the beach."
     },
     "zh": {
       "name": "邓尼特湾",
@@ -103,9 +165,19 @@
       "operator": "",
       "access": "沿邓尼特湾旁的 A836 公路，使用邓尼特附近有标识的海滩入口",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "长弧形沙滩连接邓尼特和卡斯尔敦的海岸。海风把沙堆成沙丘带，从A836公路一侧就能辨认出海湾的轮廓。",
+      "photoTip": "从现有沙丘通道靠海的一端取景，可以拍出整段海湾弧线。找机位时沿通道走。",
+      "extraFaq": {
+        "q": "去海边前在哪里查水质？",
+        "a": "在苏格兰环境保护局的浴场水质网站查询邓尼特湾，并留意海滩告示。"
+      },
+      "stewardship": "高地议会列有海漂访客中心停车场。海滩水质由苏格兰环境保护局监测并公布。",
+      "routeEnd": "沿沙滩继续走前，记下通往停车处的沙丘通道。站在海滩一侧看，沙丘上的几个缺口很相似。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://bathingwaters.sepa.org.uk/profiles/profile?location=200324",
+    "mapName": "Dunnet Bay"
   },
   {
     "slug": "castle-sinclair-girnigoe",
@@ -120,7 +192,15 @@
       "operator": "",
       "access": "via Staxigoe and Noss Head",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "The remains show how the Sinclair stronghold developed over time. Its older tower and later buildings occupy a narrow rock spur broken off from the mainland by a deep cleft.",
+      "photoTip": "Photograph from the public approach with both the tower and its rocky base in frame. From there the relationship between the defence and the terrain is easiest to read.",
+      "extraFaq": {
+        "q": "What should I look for on the approach?",
+        "a": "Look for the cleft cutting across the promontory before studying the tower and later walls. The approach shows how the landscape shaped the castle’s defences."
+      },
+      "stewardship": "The Clan Sinclair Trust commissions conservation work at the castle.",
+      "routeEnd": "Walk back towards the parking point and look across the landward approach once more to see the rock gap and the former defensive line together."
     },
     "zh": {
       "name": "辛克莱吉尔尼戈城堡",
@@ -130,9 +210,19 @@
       "operator": "",
       "access": "经斯塔克西戈和诺斯角",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "辛克莱家族的堡垒经过多次扩建，较早的塔楼与后来的建筑共同占据一条狭长石岬，深切的岩沟将石岬与陆地分开。",
+      "photoTip": "从公共步道拍摄，让塔楼和下方岩基一同入镜。这个角度最容易看懂堡垒如何借地势设防。",
+      "extraFaq": {
+        "q": "走近城堡时先看什么？",
+        "a": "先看切过岬角的岩沟，再看塔楼与后期石墙。沿进场步道走，可以理解地势怎样决定城堡防御布局。"
+      },
+      "stewardship": "城堡的保护工作由辛克莱氏族信托委托实施。",
+      "routeEnd": "返回停车点途中回望陆侧入口，将岬角的岩沟和昔日防线放在一起观察。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://her.highland.gov.uk/api/LibraryLink5WebServiceProxy/FetchResourceFromStub/1-2-3-9-6-2_189e4faeec45b69-123962_1c5d66d770af2f6.pdf",
+    "mapName": "Castle Sinclair Girnigoe"
   },
   {
     "slug": "noss-head",
@@ -145,9 +235,17 @@
       "route": "Approach from the eastern side of Wick via Staxigoe. Use the signed public route and view the headland from open ground outside the lighthouse grounds.",
       "feature": "The headland forms the southern end of Sinclair’s Bay. View the coastal rock and lighthouse in the same frame from the public approach.",
       "operator": "",
-      "access": "",
+      "access": "From Wick, use the coast road through Staxigoe towards Noss Head. Follow the signed public approach beside the lighthouse road.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Alan Stevenson’s lighthouse at Noss Head first showed its light in 1849. Its white tower stands on the headland north of Wick, above the approaches to Sinclair’s Bay.",
+      "photoTip": "Frame the tower from the public approach with the grass in the foreground. Keep the visit on the public side of the lighthouse boundaries.",
+      "extraFaq": {
+        "q": "Can I tour the lighthouse interior?",
+        "a": "Plan this stop around the exterior views from public ground. The tower and compound are separate from the clifftop walk."
+      },
+      "stewardship": "The Northern Lighthouse Board operates the lighthouse. Follow public access signs around the headland.",
+      "routeEnd": "Return on the public approach. For the castle ruins, take the separately signed Castle Sinclair Girnigoe route from the parking area."
     },
     "zh": {
       "name": "诺斯角",
@@ -155,11 +253,21 @@
       "route": "从威克东侧经斯塔克西戈前往，沿有标识的公共路线走，从灯塔院落外的开阔地看岬角。",
       "feature": "岬角位于辛克莱湾南端。从公共步道拍摄时，可以把岸边岩层和灯塔一同收入画面。",
       "operator": "",
-      "access": "",
+      "access": "从威克沿海岸公路经斯塔克西戈前往诺斯角，从灯塔道路旁有标识的公共通道步行。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "艾伦·史蒂文森设计的诺斯角灯塔于1849年首次点亮。白色灯塔位于威克以北的岬角，俯瞰进入辛克莱湾的海域。",
+      "photoTip": "从公共步道以草地为前景拍摄灯塔，游览范围以灯塔院界外的公共通道为准。",
+      "extraFaq": {
+        "q": "可以参观灯塔内部吗？",
+        "a": "这站适合在公共地段看灯塔外观。塔楼与院落独立于崖顶步道。"
+      },
+      "stewardship": "灯塔由北方灯塔委员会运行。岬角步行请沿公共通行标识。",
+      "routeEnd": "沿公共通道返回。若继续看城堡遗址，从停车处转走另有标识的辛克莱吉尔尼戈路线。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.nlb.org.uk/lighthouses/noss-head/",
+    "mapName": "Noss Head"
   },
   {
     "slug": "keiss-castle",
@@ -172,9 +280,17 @@
       "route": "Approach the village of Keiss and follow the public coastal route towards the old castle. Pick an open viewpoint with firm footing overlooking the remaining walls.",
       "feature": "The tall ruined tower sits above Sinclair’s Bay. The old ruin and occupied house are distinct buildings, so keep to the public coast route.",
       "operator": "",
-      "access": "",
+      "access": "Leave the A99 at Keiss and use the village-side coastal approach to the old ruin.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Old Keiss Castle is the ruined coastal tower in the Highland Historic Environment Record. The later Keiss Castle inland is a separate building. The surviving tower gives a sense of how the older stronghold sat above Sinclair’s Bay.",
+      "photoTip": "From the public coastal approach, frame the tall masonry with the waves below to show the drop beneath it.",
+      "extraFaq": {
+        "q": "Which building should I search for on the map?",
+        "a": "Search for Old Keiss Castle near Keiss on Sinclair’s Bay. This guide leads to the ruined coastal tower."
+      },
+      "stewardship": "Highland Council records the old tower in its Historic Environment Record. Follow local access signs when viewing the ruin from the coast.",
+      "routeEnd": "After viewing the old tower, retrace the village-side path. Use the village as the return landmark rather than heading through the newer house’s grounds."
     },
     "zh": {
       "name": "凯斯城堡",
@@ -182,11 +298,21 @@
       "route": "到凯斯村后沿公共海岸步道走向旧城堡，选一处地面稳固、视野开阔的位置看残存石墙。",
       "feature": "高耸的塔楼遗址立在辛克莱湾上方。旧城堡遗址与有人使用的宅邸是两座建筑，游览时沿公共海岸步道走。",
       "operator": "",
-      "access": "",
+      "access": "沿 A99 到凯斯村，从村庄一侧接上海岸通道前往旧堡遗址。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "高地历史环境档案所登记的旧凯斯城堡，是海岸边的塔楼遗址。内陆另一座凯斯城堡建于后期，两者各自独立。残存塔楼仍能看出旧堡如何俯瞰辛克莱湾。",
+      "photoTip": "在公共海岸通道上将高耸的石墙和下方海浪一起取景，可拍出城堡下方的高差。",
+      "extraFaq": {
+        "q": "地图上该搜哪一座城堡？",
+        "a": "搜索辛克莱湾凯斯村附近的“Old Keiss Castle”。本页的游览目标是海岸塔楼遗址。"
+      },
+      "stewardship": "高地议会将旧塔楼列入历史环境档案。从海岸观看遗址时，沿现场通行标识行走。",
+      "routeEnd": "看完旧塔楼后沿来时的村边小径返回，以村庄为回程参照，沿公共通道绕开后期宅邸用地。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://her.highland.gov.uk/Monument/MHG1660",
+    "mapName": "Old Keiss Castle"
   },
   {
     "slug": "old-wick-castle",
@@ -201,7 +327,15 @@
       "operator": "Historic Environment Scotland",
       "access": "via the south side of Wick",
       "hours": "Open year-round. Follow any temporary closure signage.",
-      "fee": "Free admission."
+      "fee": "Free admission.",
+      "history": "Historic Environment Scotland identifies Old Wick as one of Scotland’s earliest surviving stone castles. Its tall, plain tower occupies the end of a narrow promontory cut by steep sea inlets.",
+      "photoTip": "Use a side view from the public approach where an inlet and the tower fit into the same frame. Keep clear of fenced areas.",
+      "extraFaq": {
+        "q": "Why is the approach worth walking?",
+        "a": "The headland narrows as you approach. From the public footpath you can see how the sea inlets protected the sides of the tower."
+      },
+      "stewardship": "Historic Environment Scotland provides visitor information for this site.",
+      "routeEnd": "On the way back, stop where the path widens to compare the two sea inlets before rejoining the town-side approach."
     },
     "zh": {
       "name": "旧威克城堡",
@@ -211,9 +345,19 @@
       "operator": "苏格兰历史环境局",
       "access": "从威克南侧到步道入口",
       "hours": "全年开放，临时封闭以现场标识为准。",
-      "fee": "免费参观。"
+      "fee": "免费参观。",
+      "history": "苏格兰历史环境局将旧威克城堡列为苏格兰现存较早的石造城堡之一。朴素的高塔位于狭长岬角末端，两侧是陡峭的海蚀沟。",
+      "photoTip": "在公共步道上找能同时拍到海蚀沟和塔楼的侧面角度，避开围栏内地段。",
+      "extraFaq": {
+        "q": "为什么值得步行去看这座遗址？",
+        "a": "越接近塔楼，岬角越窄。从公共步道可以看清两侧海蚀沟如何形成天然屏障。"
+      },
+      "stewardship": "苏格兰历史环境局提供此处的访客信息。",
+      "routeEnd": "回程在步道较宽处停下来比较两侧海蚀沟，再沿通往城镇的入口路线离开。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.historicenvironment.scot/visit/all/castle-of-old-wick/plan-your-visit/",
+    "mapName": "Castle of Old Wick"
   },
   {
     "slug": "wick-heritage-museum",
@@ -228,7 +372,15 @@
       "operator": "Wick Society",
       "access": "on foot from central Wick via Bank Row",
       "hours": "The published schedule is Monday–Saturday 10:00–15:45 and Sundays in July and August 11:00–15:00. Check the museum for seasonal changes.",
-      "fee": "Adults £7.50 and children £1.00 on the museum’s published tariff."
+      "fee": "Adults £7.50 and children £1.00 on the museum’s published tariff.",
+      "history": "Wick Society’s museum occupies connected buildings on Bank Row in Pulteneytown. Its fishing exhibits and Johnston photographs document the work, homes and streets of a town shaped by the herring industry.",
+      "photoTip": "Start with a street view of the Bank Row frontage, then check the museum’s indoor photography rules at the entrance.",
+      "extraFaq": {
+        "q": "Where can I see how the museum relates to the harbour?",
+        "a": "Continue through Pulteneytown towards Wick Harbour after the visit. Compare the street layout and harbour views with the historic photographs on display."
+      },
+      "stewardship": "Wick Society provides visitor information for this site.",
+      "routeEnd": "After the displays, step back onto Bank Row and trace the short waterfront connection through Pulteneytown towards Wick Harbour."
     },
     "zh": {
       "name": "威克遗产博物馆",
@@ -238,9 +390,19 @@
       "operator": "威克协会",
       "access": "从威克中心步行至班克街",
       "hours": "馆方公布的时段为周一至周六 10:00–15:45，7 月和 8 月的周日 11:00–15:00。季节调整以馆方公告为准。",
-      "fee": "馆方公布的票价为成人 £7.50、儿童 £1.00。"
+      "fee": "馆方公布的票价为成人 £7.50、儿童 £1.00。",
+      "history": "威克协会的博物馆位于普尔特尼镇银行街，由相连的几栋建筑组成。渔业展品与约翰斯顿摄影收藏记录了鲱鱼产业塑造的工作、家庭和街道。",
+      "photoTip": "先在街上拍下银行街一侧的馆舍外观。入馆后按入口公布的室内拍摄规定参观。",
+      "extraFaq": {
+        "q": "参观后去哪里看展品所对应的港区？",
+        "a": "出馆后穿过普尔特尼镇走向威克港，沿途可把现今街道和港口与展出的历史照片对照。"
+      },
+      "stewardship": "威克协会提供此处的访客信息。",
+      "routeEnd": "看完展览回到银行街，从普尔特尼镇步行前往威克港，沿途对照馆内看过的老街区照片。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.wickheritage.org/",
+    "mapName": "Wick Heritage Museum"
   },
   {
     "slug": "whaligoe-steps",
@@ -255,7 +417,15 @@
       "operator": "",
       "access": "Turn off the A99 at Ulbster for the signed Whaligoe access",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "The stone stair linked the cliff top with a sheltered fishing inlet below. Its winding lines explain how people could carry fish up from a landing place where a conventional harbour road would have been difficult to build.",
+      "photoTip": "Use the signed upper approach for an overview of the cove and the stair. A longer lens captures the masonry without requiring a descent.",
+      "extraFaq": {
+        "q": "Do I have to go all the way down?",
+        "a": "The upper approach gives a view of the cove. If the steps are open and dry, choose a turnaround point with the return climb in mind."
+      },
+      "stewardship": "Highland Council is leading the visitor infrastructure project at Whaligoe Steps. The staircase and quay are listed heritage structures.",
+      "routeEnd": "If you descend, allow a pause on the way back up and keep the narrow stair clear when passing other walkers."
     },
     "zh": {
       "name": "沃利戈石阶",
@@ -265,9 +435,19 @@
       "operator": "",
       "access": "沿 A99 到厄尔布斯特，按沃利戈指示牌转入入口道路",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "石阶将崖顶与下方避风的渔业小湾连在一起。沿崖盘绕的走线，展示了在难以修筑港口道路的地形里，人们如何将鱼获从泊船处搬上崖顶。",
+      "photoTip": "从有标识的上方通道拍摄小湾和阶梯全景，用长焦即可看清石砌细节。",
+      "extraFaq": {
+        "q": "一定要走到底吗？",
+        "a": "上方通道已经能看到小湾。石阶开放且路面干燥时，可根据返回时的爬升量选择折返点。"
+      },
+      "stewardship": "惠利戈石阶的访客设施改善项目由高地议会牵头。石阶和码头均为列册历史建筑。",
+      "routeEnd": "如果走下石阶，回程预留上坡休息时间，在狭窄段与其他游客错身时给对方留出空间。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.highland.gov.uk/download/meetings/id/87703/4.%2520Community%2520Regeneration%2520Fund%2520Assessment%2520of%2520Applications#page=67",
+    "mapName": "Whaligoe Steps"
   },
   {
     "slug": "grey-cairns-of-camster",
@@ -282,7 +462,15 @@
       "operator": "Historic Environment Scotland",
       "access": "via the Camster minor road from the A99",
       "hours": "Open year-round. Follow any temporary closure signage.",
-      "fee": "Free admission."
+      "fee": "Free admission.",
+      "history": "The long and round cairns are Neolithic burial monuments. Seen together, the extended shape of the long cairn and the compact outline of its neighbour make the two forms easy to compare.",
+      "photoTip": "Photograph the long cairn from the boardwalk with the moor behind it. Include a stretch of the boardwalk for scale.",
+      "extraFaq": {
+        "q": "Can I understand the site without entering a chamber?",
+        "a": "Yes. Compare the two outlines from the boardwalk and read the entrance information. Follow posted rules around the chamber openings."
+      },
+      "stewardship": "Historic Environment Scotland provides visitor information for this site.",
+      "routeEnd": "Compare the two mounds from the marked visitor route, then return along the boardwalk rather than cutting across the moor."
     },
     "zh": {
       "name": "坎斯特灰石墓",
@@ -292,9 +480,19 @@
       "operator": "苏格兰历史环境局",
       "access": "从 A99 公路转入坎斯特支路",
       "hours": "全年开放，临时封闭以现场标识为准。",
-      "fee": "免费参观。"
+      "fee": "免费参观。",
+      "history": "长形石墓与圆形石墓都是新石器时代墓葬。把两座放在同一视野中，更容易比较长形墓延展的轮廓和圆形墓紧凑的平面。",
+      "photoTip": "从木栈道拍长形石墓，以荒原作背景。将一段栈道纳入画面，有助于表现遗址尺度。",
+      "extraFaq": {
+        "q": "不进入墓室也能看懂遗址吗？",
+        "a": "可以。沿栈道比较两座石墓的外形，再读入口说明。墓室开口附近请遵守现场标识。"
+      },
+      "stewardship": "苏格兰历史环境局提供此处的访客信息。",
+      "routeEnd": "沿标示的访客路线比较两个石冢，再沿木栈道折返，避免横穿荒原。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.historicenvironment.scot/visit/all/grey-cairns-of-camster/plan-your-visit/",
+    "mapName": "Grey Cairns of Camster"
   },
   {
     "slug": "hill-o-many-stanes",
@@ -309,7 +507,15 @@
       "operator": "Historic Environment Scotland",
       "access": "A99 near Mid Clyth",
       "hours": "Open year-round. Follow any temporary closure signage.",
-      "fee": "Free admission."
+      "fee": "Free admission.",
+      "history": "Rows of low stones spread down the slope at Mid Clyth. Their shared alignment is the feature to look for, especially where the stones begin to blend in with the surrounding grass.",
+      "photoTip": "Stand at the side of the rows and take a low oblique photograph. Side light helps pick the stones out from the grass.",
+      "extraFaq": {
+        "q": "Where is the best place to see the rows?",
+        "a": "Use the edge of the site and look diagonally across the slope. The staggered rows are easier to distinguish from the side."
+      },
+      "stewardship": "Historic Environment Scotland provides visitor information for this site.",
+      "routeEnd": "Follow the uphill edge for a second view of the rows, then retrace the same path to the roadside access."
     },
     "zh": {
       "name": "群石山",
@@ -319,9 +525,19 @@
       "operator": "苏格兰历史环境局",
       "access": "走 A99 公路至米德克利斯附近",
       "hours": "全年开放，临时封闭以现场标识为准。",
-      "fee": "免费参观。"
+      "fee": "免费参观。",
+      "history": "成排低石沿米德克莱斯的山坡展开。观察重点是石列共同的走向，尤其是石块逐渐与草地融在一起的位置。",
+      "photoTip": "站在石列侧边，斜向低角度拍摄。侧光可以让低石从草地背景中显出来。",
+      "extraFaq": {
+        "q": "站在哪里最容易看懂石列？",
+        "a": "沿遗址边缘斜看坡面。从侧面观察，比较容易分辨彼此错开的石列。"
+      },
+      "stewardship": "苏格兰历史环境局提供此处的访客信息。",
+      "routeEnd": "沿坡上遗址边缘换个角度再看石列，之后循原路回到公路入口。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.historicenvironment.scot/visit/all/hill-omany-stanes/plan-your-visit/",
+    "mapName": "Hill o' Many Stanes"
   },
   {
     "slug": "achavanich",
@@ -334,9 +550,17 @@
       "route": "Approach from the minor road near Loch Stemster and use a safe stopping place clear of traffic. View the standing stones from outside the setting before walking around it on firm ground.",
       "feature": "The upright slabs form an open arc rather than a solid ring. Look along the ends of the arc for a wider view of the setting.",
       "operator": "",
-      "access": "",
+      "access": "Follow the minor road beside Loch Stemster and park clear of the carriageway before walking to the stones.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "At Achavanich the standing slabs form an open horseshoe above Loch Stemster. Many stones are set lengthwise along the alignment, a detail that stands out when you look along the row.",
+      "photoTip": "Photograph across the open end of the horseshoe to show both arms of the alignment without obscuring the gaps.",
+      "extraFaq": {
+        "q": "How can I see the horseshoe outline?",
+        "a": "Start at the open end and compare the two arms before walking the outside edge. Leave the stones and surrounding ground undisturbed."
+      },
+      "stewardship": "The standing stones are a scheduled monument, recorded in Highland Council’s heritage register.",
+      "routeEnd": "Finish near the open end of the horseshoe and look out towards Loch Stemster before returning to the roadside stopping point."
     },
     "zh": {
       "name": "阿哈瓦尼赫石阵",
@@ -344,11 +568,21 @@
       "route": "从斯特姆斯特湖附近的支路接近，在不妨碍车辆的安全处停下。先从外围观察立石，再沿稳固地面绕行。",
       "feature": "立石排成一段开口弧线。从弧线一端顺势望过去，更容易看清整体排列。",
       "operator": "",
-      "access": "",
+      "access": "沿斯特姆斯特湖边的支路前往，靠边停靠时让开行车道。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "阿查瓦尼赫的立石在斯特姆斯特湖上方排成开放的马蹄形。多块石板的长边顺着石列走向，从排列一端望过去尤其明显。",
+      "photoTip": "从马蹄形开口一端拍摄，尽量让两侧立石和石板之间的空隙同时入镜。",
+      "extraFaq": {
+        "q": "怎样看清马蹄形轮廓？",
+        "a": "由开口一端先比较两侧石列，再绕外缘观察。请保留石块与周围地面原状。"
+      },
+      "stewardship": "这组立石属于苏格兰法定保护古迹，已纳入高地议会历史环境档案。",
+      "routeEnd": "最后回到马蹄形石阵的开口处，看向斯特姆斯特湖，再返回路旁停靠点。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://her.highland.gov.uk/Monument/MHG1315",
+    "mapName": "Achavanich"
   },
   {
     "slug": "cairn-of-get",
@@ -360,22 +594,40 @@
       "place": "Ulbster",
       "route": "Find the signed footpath near Ulbster, then follow the path and boardwalk across the damp ground. View the cairn from its perimeter and return along the same path.",
       "feature": "The low stones are best understood from the outside, where the shape stands out against the landscape. Avoid standing on the wall tops.",
-      "operator": "Historic Environment Scotland",
+      "operator": "",
       "access": "A99 near Ulbster",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Cairn of Get is a chambered burial monument near Ulbster. From outside, its shaped forecourt and the line of stones towards the chamber show how the entrance was arranged.",
+      "photoTip": "Take a three-quarter view from the perimeter so the forecourt and low stonework sit in the same frame.",
+      "extraFaq": {
+        "q": "Can I pair this walk with Whaligoe Steps?",
+        "a": "Yes. Both stops are near Ulbster. Use each site’s own path entrance and allow for wet ground on the cairn approach."
+      },
+      "stewardship": "Historic Environment Scotland lists the cairn as scheduled monument SM90048. Follow the access signs at the footpath entrance.",
+      "routeEnd": "On the return, pause where the boardwalk comes back onto firmer ground to look back at the cairn’s low outline against the moor."
     },
     "zh": {
       "name": "盖特石墓",
       "place": "厄尔布斯特",
       "route": "在厄尔布斯特附近找有标识的步道入口，沿小径和栈道穿过潮湿地面。从外围参观石墓后原路返回。",
       "feature": "从外侧最容易看懂低矮石墙的平面轮廓，也能拍到周围地貌。步行时避开墙顶。",
-      "operator": "苏格兰历史环境局",
+      "operator": "",
       "access": "走 A99 公路至厄尔布斯特附近",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "盖特石墓是奥尔布斯特附近的一座石室墓。站在外侧，能从前庭形状和通往墓室的石列看出入口如何安排。",
+      "photoTip": "在遗址外围斜向取景，把前庭和低矮石砌结构一起拍进去。",
+      "extraFaq": {
+        "q": "能与惠利戈石阶安排在同一趟吗？",
+        "a": "可以。两处都靠近奥尔布斯特，应分别使用各自的步道入口，并为石墓沿途的湿地留出步行时间。"
+      },
+      "stewardship": "苏格兰历史环境局将石墓列为编号 SM90048 的法定保护古迹。参观请沿步道入口的通行标识。",
+      "routeEnd": "回程走到栈道接回坚实地面的位置时，可回看石墓低矮的轮廓与荒原背景。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "",
+    "mapName": "Cairn of Get"
   },
   {
     "slug": "yarrows",
@@ -388,9 +640,17 @@
       "route": "Start at the signed Yarrows archaeology trail access near Thrumster. Use the trail markers to combine the loch views with the prehistoric sites on the surrounding slopes.",
       "feature": "This is a landscape walk with separate archaeological stops. The view across the water gives a better sense of how the sites sit around the loch.",
       "operator": "",
-      "access": "",
+      "access": "Leave the A99 near Thrumster for Sarclet and follow signs for Yarrows Archaeological Trail.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "The archaeology trail above Loch of Yarrows crosses a landscape with Neolithic cairns and later prehistoric remains. The different structures are spread across the hillside rather than grouped inside a single enclosure.",
+      "photoTip": "From an established stretch of the trail above the water, use the loch as a backdrop to show the archaeological landscape in context.",
+      "extraFaq": {
+        "q": "Is this just a flat walk beside the loch?",
+        "a": "The archaeology trail climbs onto the hillside. Take footwear for uneven ground and keep the return route in mind at each signed stop."
+      },
+      "stewardship": "The archaeological trail was developed by the former Highland Regional Council with the local landowner. Follow the signed route between the monuments.",
+      "routeEnd": "Use the signed viewpoints to track where the cairns sit above the water. If you shorten the walk, return by the marked approach you used on the way in."
     },
     "zh": {
       "name": "亚罗湖",
@@ -398,11 +658,21 @@
       "route": "从斯拉姆斯特附近有标识的亚罗考古步道入口出发，按路标把湖景与周围山坡上的史前遗址串起来。",
       "feature": "这条路线把湖景和几处分散的考古遗址连在一起。隔水眺望最容易看清遗址与湖泊的位置关系。",
       "operator": "",
-      "access": "",
+      "access": "从斯拉姆斯特附近的 A99 离开主路，朝萨克利特方向找亚罗斯考古步道路标。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "亚罗斯湖上方的考古步道穿过一片分布着新石器时代石墓及较晚史前遗存的地带。不同遗构散在山坡上，可以对照地形逐处观察。",
+      "photoTip": "从湖面上方的既有步道取景，将湖泊作为背景，拍出遗址与周围地形的关系。",
+      "extraFaq": {
+        "q": "路线是否沿湖平走？",
+        "a": "考古步道会上到山坡。请穿适合不平地面的鞋，每到一处有路标的遗址都留意回程方向。"
+      },
+      "stewardship": "考古步道由原高地区域议会与当地土地所有者合作开设。各处遗址之间请沿有标识的路径步行。",
+      "routeEnd": "沿有标识的观景点看石墓如何分布在湖面上方。想缩短路线时，循来时有标记的通道返回。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.thebrochproject.co.uk/locations/yarrows-trail",
+    "mapName": "Yarrows Archaeological Trail"
   },
   {
     "slug": "nybster-broch",
@@ -415,9 +685,17 @@
       "route": "Follow the signed approach from Nybster to the coastal site. Walk around the low ruin on the permitted ground and return along the approach path.",
       "feature": "The broch’s low walls reveal its circular footprint. Look at the plan from an oblique angle so the wall thickness and coastal setting read together.",
       "operator": "",
-      "access": "",
+      "access": "Use the Nybster coastal turnoff from the A99 near Auckengill and look for the signed broch approach.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "The round broch and neighbouring structures occupy a coastal promontory. Excavations have helped distinguish the main drystone structure from smaller buildings around it.",
+      "photoTip": "From the approach, take a wider shot that includes the shoreline and the low ring of masonry. Avoid using wall tops as a platform.",
+      "extraFaq": {
+        "q": "What remains of the broch above ground?",
+        "a": "Look for the outline of the circular masonry and the smaller adjoining structures. Viewed together, they show the layout better than a single close-up of the tower wall."
+      },
+      "stewardship": "The broch is documented in Highland Council’s Historic Environment Record. Use the public approach and observe the marked boundaries around the remains.",
+      "routeEnd": "Look back from the approach path to compare the height of the broch wall with the smaller ruins beside it."
     },
     "zh": {
       "name": "尼布斯特石塔遗址",
@@ -425,11 +703,21 @@
       "route": "从尼布斯特按标识走向海岸遗址，在允许通行的地面绕低矮遗址一圈，再沿来路返回。",
       "feature": "石塔的低墙勾勒出圆形平面。从斜侧看，可以同时看清墙体厚度和海岸位置。",
       "operator": "",
-      "access": "",
+      "access": "走 A99 至奥肯吉尔附近，从尼布斯特海岸出口转入并寻找石塔步道标识。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "圆形石塔及相邻遗构占据一处海岸岬角。考古发掘帮助辨认主石塔的干砌石结构，以及四周较小的建筑。",
+      "photoTip": "从进场步道用较广的视角同时拍下岸线和低矮的环形石墙，别踩石墙取景。",
+      "extraFaq": {
+        "q": "地面上还能看到什么？",
+        "a": "可观察圆形石墙的轮廓和连接在旁的较小遗构。把它们放在同一视野中，比只看一段墙更容易理解布局。"
+      },
+      "stewardship": "石塔载于高地议会的历史环境档案。请从公共通道接近，并遵守遗址边界标识。",
+      "routeEnd": "回到进场步道时回望主石塔与旁边的小型遗构，对照两者石墙的高度。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://scarf.scot/regional/higharf/highland-archaeological-research-framework-case-studies/nybster-broch/",
+    "mapName": "Nybster Broch"
   },
   {
     "slug": "lybster-harbour",
@@ -442,9 +730,17 @@
       "route": "Drive down from the village to the harbour basin and park clear of working areas. Walk the public quayside and make the return up the harbour road.",
       "feature": "The basin sits down below the village. Frame the stone harbour walls and the water from the landward side, leaving room for fishing activity.",
       "operator": "",
-      "access": "",
+      "access": "Leave the A99 at Lybster. Follow the village road downhill to the basin, allowing space for vehicles driving up from the harbour.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "The stone harbour at Invershore developed around the local fishing industry. Around the sheltered basin, old stores and fishery buildings show where boats, catches and supplies once came together.",
+      "photoTip": "Photograph from the public approach above the basin to capture the sea wall and harbour buildings. Leave working quay space clear.",
+      "extraFaq": {
+        "q": "Where can I get a broad harbour view?",
+        "a": "Pause on the public harbour approach above the basin, then descend to the public quayside for a closer look at the masonry."
+      },
+      "stewardship": "The Lybster Heritage Trust preserves the old store buildings at the harbour. Use the public side of the quayside while the harbour is working.",
+      "routeEnd": "On the walk back up the harbour road, pause at a public vantage point to see the old stores in relation to the basin."
     },
     "zh": {
       "name": "利布斯特港",
@@ -452,11 +748,21 @@
       "route": "从村里沿公路下行到港池，把车停在作业区之外。沿开放的码头岸边走一段，再沿港口道路返回。",
       "feature": "港池位于村子下方。从靠陆地一侧拍下石砌港墙和水面，同时给渔业作业留出空间。",
       "operator": "",
-      "access": "",
+      "access": "沿 A99 到利布斯特，顺村道下坡至港池，为从港口上行的车辆留出会车空间。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "因弗肖尔一带的石砌港口随本地渔业发展而成。避风港池边的旧仓库和渔业建筑，保留了渔船靠泊、卸鱼和补给的空间。",
+      "photoTip": "从港池上方的公共通道俯拍，可将防波墙和港口建筑一并纳入画面。请给作业码头留出空间。",
+      "extraFaq": {
+        "q": "在哪里能看清整个港池？",
+        "a": "先在港池上方的公共通道停留，再下到公共码头一侧近看石砌结构。"
+      },
+      "stewardship": "港口旧仓库由利布斯特遗产信托保护。港口作业期间，请沿码头公共通行侧游览。",
+      "routeEnd": "沿港口道路上坡返回时，可在公共观景位置停留，看旧仓库与港池的相对位置。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.oscr.org.uk/about-charities/search-the-register/charity-details?number=SC027408",
+    "mapName": "Lybster"
   },
   {
     "slug": "dunbeath-castle",
@@ -471,7 +777,15 @@
       "operator": "Dunbeath Estate",
       "access": "A9 via Dunbeath",
       "hours": "Garden visits are by appointment.",
-      "fee": "Ask the estate about charges when arranging your visit."
+      "fee": "Ask the estate about charges when arranging your visit.",
+      "history": "Dunbeath Castle stands on a rocky projection above the coast. For garden visitors, the most useful contrast is between that exposed setting and the enclosed planting areas of the estate’s walled gardens.",
+      "photoTip": "Within the garden visit, frame the garden walls with planting in the foreground and only use the areas covered by the appointment.",
+      "extraFaq": {
+        "q": "Does a garden appointment include the castle interior?",
+        "a": "Plan around the garden appointment and ask the estate which areas it includes before arriving."
+      },
+      "stewardship": "Dunbeath Estate provides visitor information for this site.",
+      "routeEnd": "Return through the booked visitor exit. For a longer outing continue separately to Dunbeath village or Laidhay Croft Museum."
     },
     "zh": {
       "name": "邓比斯城堡花园",
@@ -481,9 +795,19 @@
       "operator": "邓比斯庄园",
       "access": "沿 A9 公路经邓比斯",
       "hours": "花园采用预约参观。",
-      "fee": "联系庄园预约时可同时询问费用。"
+      "fee": "联系庄园预约时可同时询问费用。",
+      "history": "邓比斯城堡位于高出海岸的岩石岬角。参观花园时，可留意露在海风中的城堡与庄园围墙内种植区的对照。",
+      "photoTip": "花园参观时以植物为前景拍摄围墙，并在预约包含的区域内取景。",
+      "extraFaq": {
+        "q": "花园预约包含城堡室内吗？",
+        "a": "按花园预约安排参观，出发前可向庄园了解预约所包含的具体区域。"
+      },
+      "stewardship": "邓比斯庄园提供此处的访客信息。",
+      "routeEnd": "按预约安排的访客出口离开。若还想继续游览，可另到邓比斯村或莱迪农舍博物馆。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.parksandgardens.org/places/dunbeath-castle",
+    "mapName": "Dunbeath Castle"
   },
   {
     "slug": "laidhay-croft-museum",
@@ -498,7 +822,15 @@
       "operator": "Laidhay Preservation Trust",
       "access": "A9 just north of Dunbeath",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Laidhay preserves a traditional Caithness croft house. Its long footprint brings domestic and farming spaces close together, under a thatched roof laid over turf.",
+      "photoTip": "Use an oblique view along the long wall to show the roofline and the various entrances. Ask before photographing indoor displays.",
+      "extraFaq": {
+        "q": "What detail best explains the building?",
+        "a": "Compare the domestic rooms with the agricultural space and notice how they sit under the same long roof."
+      },
+      "stewardship": "Laidhay Preservation Trust provides visitor information for this site.",
+      "routeEnd": "After seeing the rooms, walk back towards the entrance and look along the outside wall to place the different indoor spaces in the building’s footprint."
     },
     "zh": {
       "name": "莱德海农舍博物馆",
@@ -508,9 +840,19 @@
       "operator": "莱德海保护信托",
       "access": "走 A9 公路至邓比斯以北",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "莱迪农舍博物馆保留了凯斯内斯传统小农舍。它的狭长平面把家庭生活和农务空间连在一起，屋顶则在草皮基层上铺茅草。",
+      "photoTip": "沿长墙斜拍，可表现屋脊长度与各处入口。室内展品拍摄请先向馆方询问。",
+      "extraFaq": {
+        "q": "哪个细节最能说明农舍的用途？",
+        "a": "对照居住空间与农业空间，留意不同用途的房间如何共用一条狭长屋顶。"
+      },
+      "stewardship": "莱德海保护信托提供此处的访客信息。",
+      "routeEnd": "看过各展室后回到入口附近，沿外墙看建筑走向，对照屋内不同空间在整座农舍中的位置。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.caithness.org/community/museums/laidhay/index.htm",
+    "mapName": "Laidhay Croft Museum"
   },
   {
     "slug": "thurso-castle",
@@ -523,9 +865,17 @@
       "route": "Approach on the public side of Thurso East. Use the coastal view to see the ruined castle exterior and leave the grounds and walls undisturbed.",
       "feature": "The ruins overlook Thurso Bay. Set the outline of the surviving walls against the bay to show where the castle sits.",
       "operator": "",
-      "access": "",
+      "access": "Cross the River Thurso towards Thurso East and use public ground on the bay side for exterior views.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Thurso Castle’s ruin stands above the east side of Thurso Bay. Its surviving walls and window openings mark a later coastal castle, distinct from the older church remains in the town centre.",
+      "photoTip": "Use the public coastal view and a longer lens to frame the surviving windows. Leave the private grounds beyond the boundary.",
+      "extraFaq": {
+        "q": "Is this an interior castle tour?",
+        "a": "Plan for an exterior view from public ground. The castle is on private property."
+      },
+      "stewardship": "The castle and grounds are privately owned. See the ruins from the public approach along the bay.",
+      "routeEnd": "Return along the bay-side public approach towards Thurso East and use the river crossing to continue into the old town."
     },
     "zh": {
       "name": "瑟索城堡遗址",
@@ -533,11 +883,21 @@
       "route": "从瑟索东区的公共通行侧接近，在海岸上看城堡遗址外观，避开遗址内部和石墙。",
       "feature": "遗址俯瞰瑟索湾。把残存城墙的轮廓放在海湾背景中，能交代清楚城堡的位置。",
       "operator": "",
-      "access": "",
+      "access": "跨过瑟索河前往瑟索东区，在临湾的公共地段看遗址外观。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "瑟索城堡遗址立在瑟索湾东侧。残墙与窗洞属于后期海岸城堡，与市中心年代更早的教堂遗址是两处地点。",
+      "photoTip": "从公共海岸观景位置用长焦拍窗洞，游览范围以私人地界之外为准。",
+      "extraFaq": {
+        "q": "可以进到城堡内部参观吗？",
+        "a": "这里适合在公共地段看外观，城堡位于私人土地上。"
+      },
+      "stewardship": "城堡及其用地为私人所有，可从瑟索湾沿岸的公共通道观看遗址。",
+      "routeEnd": "沿瑟索湾一侧的公共通道返回瑟索东区，再过河前往旧城。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.highland.gov.uk/download/downloads/id/2544/report_of_the_wick_and_thurso_charrettes_3_thurso_medium_resolution.pdf#page=38",
+    "mapName": "Thurso Castle"
   },
   {
     "slug": "old-st-peters-church",
@@ -550,9 +910,17 @@
       "route": "Walk into Thurso’s old town and approach the church from the public street. Use the exterior view and any signed public access around the site.",
       "feature": "The medieval church gives the old town a focal point. Start with a broad view of the surviving masonry before looking for individual details.",
       "operator": "",
-      "access": "",
+      "access": "Walk from central Thurso into the old town near the river and follow the search pin for the historic church and burial ground.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "The ruins beside the River Thurso preserve fabric from several building phases. The small apsidal section and larger nave and transepts are useful points of comparison when looking at the exterior.",
+      "photoTip": "Use the public street to find an angle that includes both the small apsidal end and the taller masonry. Keep paths around the burial ground clear.",
+      "extraFaq": {
+        "q": "Is this the present St Peter’s and St Andrew’s church?",
+        "a": "This page leads to the ruins and burial ground in Thurso’s old town beside the river. The present parish church is a separate landmark."
+      },
+      "stewardship": "Highland Council records the church and burial ground as a scheduled site. Follow the signs around the exterior and burial ground.",
+      "routeEnd": "After viewing the street-facing masonry, return towards the river to continue through Thurso’s old town."
     },
     "zh": {
       "name": "瑟索老圣彼得教堂",
@@ -560,11 +928,21 @@
       "route": "步行进入瑟索旧城，由公共街道接近教堂。先从外部观看，再按现场标识使用开放通道。",
       "feature": "这座中世纪教堂是旧城的地标。先看残存石造建筑的全貌，再留意局部细节。",
       "operator": "",
-      "access": "",
+      "access": "从瑟索市中心步行到河边旧城，按历史教堂与墓地的专属地图搜索入口前往。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "瑟索河旁的教堂遗址保留了多个建造时期的结构。看外观时，可比较较小的半圆后殿与尺度更大的中殿和横翼。",
+      "photoTip": "在公共街道上找能同时拍到小后殿和较高石墙的角度，给墓园周围的通道留出空间。",
+      "extraFaq": {
+        "q": "这里是现在使用的圣彼得与圣安德鲁教堂吗？",
+        "a": "本页指向瑟索旧城河畔的教堂遗址及墓地。现用的堂区教堂是另一处地标。"
+      },
+      "stewardship": "高地议会的历史环境档案将教堂及墓地记录为法定保护遗址。看外观及墓地区域时，请沿现场标识通行。",
+      "routeEnd": "在街边看过石墙细节后，朝河边走回，可顺路继续逛瑟索旧城。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://her.highland.gov.uk/Monument/MHG1403",
+    "mapName": "Old St Peter’s Church and Burial Ground"
   },
   {
     "slug": "scrabster-harbour",
@@ -579,7 +957,15 @@
       "operator": "Scrabster Harbour Trust",
       "access": "A9 from Thurso",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Scrabster serves as both a working harbour and the mainland terminal for sailings to Stromness. The outer breakwater, ferry berth and fishing areas tell different parts of the port’s story.",
+      "photoTip": "From the public terminal approach, frame the vessel and the harbour entrance together. Keep freight lanes and berth approaches clear.",
+      "extraFaq": {
+        "q": "Where should ferry passengers head first?",
+        "a": "Use the terminal entrance specified by the ferry operator and check its vehicle or foot-passenger check-in instructions."
+      },
+      "stewardship": "Scrabster Harbour Trust provides visitor information for this site.",
+      "routeEnd": "Finish on the public terminal approach. If you are sailing, follow the passenger or vehicle check-in route marked for your booking."
     },
     "zh": {
       "name": "斯克拉布斯特港",
@@ -589,9 +975,19 @@
       "operator": "斯克拉布斯特港信托",
       "access": "从瑟索走 A9 公路",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "斯克拉布斯特既是作业港，也是前往斯特罗姆内斯的渡轮在本岛的码头。外防波堤、渡轮泊位和渔业区各有不同的用途。",
+      "photoTip": "从客运站公共通道拍摄船只与港口入口，避开货运车道和泊位通道。",
+      "extraFaq": {
+        "q": "搭渡轮先去哪里？",
+        "a": "前往船方指定的客运站入口，并先核对驾车或步行旅客的报到说明。"
+      },
+      "stewardship": "斯克拉布斯特港信托提供此处的访客信息。",
+      "routeEnd": "在客运站公共通道结束游览。乘船时按预订所对应的步行或车辆报到指示通行。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.scrabster.co.uk/",
+    "mapName": "Scrabster"
   },
   {
     "slug": "sandside-bay",
@@ -604,9 +1000,17 @@
       "route": "Head towards the shore from Reay and use the public beach access. Walk the open bay within the signed area and check conditions before going down to the waterline.",
       "feature": "The bay opens wide beyond the dunes. View the curve of the bay from dry sand and follow local safety signage.",
       "operator": "",
-      "access": "",
+      "access": "Use the A836 to reach Reay, then follow public shore access and the notices at the beach approach.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Sandside Bay forms a broad coastal curve near Reay with dunes and a burn behind the shore. The bay is included in the official Dounreay coastal monitoring programme.",
+      "photoTip": "Use an established approach above the beach to capture the shape of the bay. Read the posted safety advice before going onto the sand.",
+      "extraFaq": {
+        "q": "What local notices are important here?",
+        "a": "Check the signs on the approach and the official Sandside monitoring information before planning time on the beach."
+      },
+      "stewardship": "The UK Government publishes the Dounreay onshore monitoring results for Sandside. Follow the beach signs for local access and safety information.",
+      "routeEnd": "Return by the same signed beach approach. Leave time to cross back through the dunes to the village-side route."
     },
     "zh": {
       "name": "桑赛德湾",
@@ -614,11 +1018,21 @@
       "route": "从雷伊前往海岸，使用公共海滩入口。在标识允许的区域沿海湾走，下到水线前先看风浪和现场告示。",
       "feature": "穿过沙丘后，海湾向两侧展开。从干沙处看海湾弧线，并遵守现场安全标识。",
       "operator": "",
-      "access": "",
+      "access": "沿 A836 到雷伊，再按公共海岸通行指示和海滩入口告示前往。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "桑赛德湾在雷伊附近形成宽阔的海岸弧线，岸后有沙丘和溪流。这里纳入了敦雷沿岸环境监测计划。",
+      "photoTip": "从沙滩上方的既有通道拍海湾全形。下到沙滩前先阅读现场安全告示。",
+      "extraFaq": {
+        "q": "到海湾要看哪些当地告示？",
+        "a": "安排沙滩停留前，先阅读入口告示和桑赛德湾的沿岸监测信息。"
+      },
+      "stewardship": "英国政府发布敦雷项目在桑赛德湾的沿岸监测结果。前往海滩以现场通行及安全告示为准。",
+      "routeEnd": "沿原有标识的海滩通道返回，留出穿回沙丘、接上村庄道路的时间。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.gov.uk/government/publications/onshore-monitoring-of-radioactive-particles",
+    "mapName": "Sandside Bay Beach"
   },
   {
     "slug": "strathnaver-museum",
@@ -633,7 +1047,15 @@
       "operator": "Strathnaver Museum",
       "access": "A836 via Bettyhill",
       "hours": "The published 2026/27 off-season schedule lists November and March, Tuesday–Thursday, 10:00–14:00, with last admission at 13:30.",
-      "fee": "See the museum’s current visitor information for admission and concessions."
+      "fee": "See the museum’s current visitor information for admission and concessions.",
+      "history": "The museum occupies the former Farr parish church. Its collections trace local life and the Highland Clearances, connecting the surviving building and burial ground with the stories of nearby communities.",
+      "photoTip": "From the visitor approach, show the former church in its setting before focusing on individual exhibits. Check the museum’s indoor photography guidance.",
+      "extraFaq": {
+        "q": "Which part is easiest to visit with a wheelchair?",
+        "a": "The museum describes its annex as fully accessible. Consult the museum’s access guidance for the main building, where upper-floor access is restricted."
+      },
+      "stewardship": "Strathnaver Museum provides visitor information for this site.",
+      "routeEnd": "After the galleries, take in the former church from the visitor approach and compare it with the museum’s descriptions of local settlement."
     },
     "zh": {
       "name": "斯特拉斯纳弗博物馆",
@@ -643,9 +1065,19 @@
       "operator": "斯特拉斯纳弗博物馆",
       "access": "沿 A836 公路经贝蒂希尔",
       "hours": "馆方 2026／27 淡季日历公布 11 月及 3 月周二至周四 10:00–14:00 开放，13:30 停止入场。",
-      "fee": "票价及优惠见博物馆访客公告。"
+      "fee": "票价及优惠见博物馆访客公告。",
+      "history": "博物馆设在原法尔堂区教堂内。馆藏从本地生活和高地清洗历史讲起，将保存下来的教堂、墓地与周边社区的故事连起来。",
+      "photoTip": "从访客入口方向先拍旧教堂和周边环境，再进馆看单件展品。室内拍摄按博物馆规定安排。",
+      "extraFaq": {
+        "q": "使用轮椅参观时，哪个部分更容易到达？",
+        "a": "馆方说明附馆可无障碍通行。主馆上层通行有限，请参照博物馆公布的无障碍信息。"
+      },
+      "stewardship": "斯特拉斯纳弗博物馆提供此处的访客信息。",
+      "routeEnd": "看完展厅从访客入口方向观察旧教堂外观，再与馆内介绍的本地聚落历史对照。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.strathnavermuseum.org.uk/",
+    "mapName": "Strathnaver Museum"
   },
   {
     "slug": "badbea",
@@ -660,7 +1092,15 @@
       "operator": "",
       "access": "A9 near Berriedale",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "During the Highland Clearances, displaced families settled along this exposed headland. Low house remains and a memorial now mark a former village whose position makes its isolation readily apparent.",
+      "photoTip": "Photograph the memorial with the line of the headland behind it, working from the established path on the landward side.",
+      "extraFaq": {
+        "q": "What should I look for beyond the memorial?",
+        "a": "Look for low stone outlines of former buildings across the slope. View them from stable ground on the existing visitor route."
+      },
+      "stewardship": "Caithness Broch Project publishes a visitor guide to the ruins. Follow the signed approach from the A9 and leave the former house walls undisturbed.",
+      "routeEnd": "From the memorial, use the established path past the low house remains, then turn back before the ground narrows towards the cliffs."
     },
     "zh": {
       "name": "巴德比亚村遗址",
@@ -670,9 +1110,19 @@
       "operator": "",
       "access": "走 A9 公路至贝里代尔附近",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "高地清洗期间，被迫迁离原居地的家庭来到这处迎风的岬角。低矮屋基和纪念碑标记着旧村，从遗址所在位置就能感受到当年的隔绝。",
+      "photoTip": "从靠陆地的既有步道取景，把纪念碑与身后的岬角线条一同摄入。",
+      "extraFaq": {
+        "q": "纪念碑之外还能看什么？",
+        "a": "观察坡面上低矮的旧屋石墙轮廓，请从现有访客路线中地面稳固的位置观看。"
+      },
+      "stewardship": "凯斯内斯石塔项目发布了遗址游览资料。从 A9 按路标进入，请保持旧屋石墙原状。",
+      "routeEnd": "从纪念碑沿既有小径经过低矮屋基，在路面朝海崖收窄前折返。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.thebrochproject.co.uk/locations/badbea",
+    "mapName": "Badbea Clearance Village"
   },
   {
     "slug": "helmsdale-harbour",
@@ -687,7 +1137,15 @@
       "operator": "",
       "access": "A9 to Helmsdale, then the village road to Shore Street",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Helmsdale developed as a nineteenth-century fishing village at the mouth of its river. The working harbour and waterfront streets still show how the settlement grew around the coastal fishery.",
+      "photoTip": "Use the public side of Shore Street or the harbour approach for a view of the basin, stone walls and boats together.",
+      "extraFaq": {
+        "q": "Can I combine the harbour and village on foot?",
+        "a": "Yes. Follow Shore Street down to the public harbour side, then walk back into the village, keeping clear of berthing and loading areas."
+      },
+      "stewardship": "Highland Council manages and operates the harbour. Use the signed public approaches and leave the working quays clear.",
+      "routeEnd": "Walk back along Shore Street to see how the waterfront buildings sit between the river and the village streets."
     },
     "zh": {
       "name": "赫尔姆斯代尔港",
@@ -697,9 +1155,19 @@
       "operator": "",
       "access": "沿 A9 公路到赫尔姆斯代尔，再经村道前往岸街",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "赫尔姆斯代尔在19世纪发展为河口渔村。现在的作业港与沿水街道仍能看出村落如何围绕沿海渔业成长。",
+      "photoTip": "从岸街的公共一侧或进港通道取景，可以同时拍下港池、石墙与船只。",
+      "extraFaq": {
+        "q": "能步行连逛港口与村里吗？",
+        "a": "可以。沿岸街下到港口公共一侧，再步行返回村里，避开泊位和装卸区域。"
+      },
+      "stewardship": "港口由高地议会管理运营。请沿有标识的公共通道游览，给作业码头留出空间。",
+      "routeEnd": "沿岸街返回，留意水边建筑如何分布在河道和村街之间。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.highland.gov.uk/ferries-harbours/helmsdale-harbour",
+    "mapName": "Helmsdale"
   },
   {
     "slug": "dun-dornaigil",
@@ -714,7 +1182,15 @@
       "operator": "Historic Environment Scotland",
       "access": "Strath More road from Hope",
       "hours": "Open year-round. Follow any temporary closure signage.",
-      "fee": "Free admission."
+      "fee": "Free admission.",
+      "history": "This Iron Age broch preserves a tall section of its drystone tower. The large triangular lintel over the low entrance is the clearest architectural detail to pick out from the approach.",
+      "photoTip": "Take a ground-level photograph with the lintel and surviving wall in the same frame. View the masonry without climbing it.",
+      "extraFaq": {
+        "q": "What is the triangular stone above the opening?",
+        "a": "It is the lintel above the broch entrance. Use the ground-level approach to see how it spans the opening."
+      },
+      "stewardship": "Historic Environment Scotland provides visitor information for this site.",
+      "routeEnd": "Before leaving, step back onto the approach to see how the tall wall stands out on the valley floor, then return to the roadside access."
     },
     "zh": {
       "name": "邓多奈吉尔石塔",
@@ -724,9 +1200,19 @@
       "operator": "苏格兰历史环境局",
       "access": "从霍普沿斯特拉斯莫尔公路前往",
       "hours": "全年开放，临时封闭以现场标识为准。",
-      "fee": "免费参观。"
+      "fee": "免费参观。",
+      "history": "这座铁器时代石塔保留了较高的一段干砌石塔墙。低矮入口上方的大型三角石楣，是从进场方向最容易辨认的建筑细节。",
+      "photoTip": "从地面拍摄，将三角石楣和残墙纳入同一画面，在地面观察石砌细节。",
+      "extraFaq": {
+        "q": "开口上方的三角形石头是什么？",
+        "a": "那是石塔入口的石楣。站在地面通道上，可以看清它如何横跨开口。"
+      },
+      "stewardship": "苏格兰历史环境局提供此处的访客信息。",
+      "routeEnd": "离开前从进场步道稍退后，看高石墙如何从河谷地面凸显出来，再回到公路入口。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.historicenvironment.scot/visit/all/dun-dornaigil-broch/plan-your-visit/",
+    "mapName": "Dun Dornaigil"
   },
   {
     "slug": "forsinard-flows",
@@ -741,7 +1227,15 @@
       "operator": "RSPB",
       "access": "A897 or Far North Line to Forsinard",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Forsinard’s pools and peat surfaces form part of the Flow Country blanket bog landscape. The Dubh Lochan boardwalk and lookout tower give two perspectives on the same patterned wetland.",
+      "photoTip": "From the tower when open, include a line of pools and the low surrounding hills. On the boardwalk, use side light on the pool margins.",
+      "extraFaq": {
+        "q": "Can I arrive by train?",
+        "a": "Forsinard is on the Far North Line. Check that both your outward train and a return service stop there before choosing a trail."
+      },
+      "stewardship": "RSPB provides visitor information for this site.",
+      "routeEnd": "After the tower, remain on the signed boardwalk and follow the trail back towards the visitor start point near the station."
     },
     "zh": {
       "name": "福西纳德泥炭沼泽",
@@ -751,9 +1245,19 @@
       "operator": "英国皇家鸟类保护协会",
       "access": "走 A897 公路，或搭远北铁路至福西纳德站",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "福西纳德的水塘与泥炭地属于弗洛乡原的毯状泥炭沼泽。沿杜夫洛汉栈道平视，再从瞭望塔俯看，可比较同一湿地的两种视角。",
+      "photoTip": "瞭望塔开放时，可把一列水塘和远处低丘一起拍下。在栈道上可借侧光拍水塘边缘。",
+      "extraFaq": {
+        "q": "可以坐火车到这里吗？",
+        "a": "福西纳德位于远北铁路线上。选择步道前，先确认去程与返程班次都停靠本站。"
+      },
+      "stewardship": "英国皇家鸟类保护协会提供此处的访客信息。",
+      "routeEnd": "离开瞭望塔后继续沿有标识的栈道，返回车站附近的步道起点。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://www.rspb.org.uk/days-out/reserves/forsinard-flows",
+    "mapName": "Forsinard Flows"
   },
   {
     "slug": "brough-bay",
@@ -766,9 +1270,17 @@
       "route": "Turn off near Brough for the shore and use the public approach to the bay. View the slipway and the water from above before deciding how far to walk.",
       "feature": "The slipway points directly into the Pentland Firth. A view from dry ground near the approach shows how the land shelters the little bay.",
       "operator": "",
-      "access": "",
+      "access": "From Dunnet take the B855 towards the headland, then use the turnoff for the slipway at Brough.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "The stone slipway dates to the building of Dunnet Head Lighthouse and was used to land supplies. The ramp and small sheltered cove explain why this spot was chosen over the more exposed headland.",
+      "photoTip": "Stay above the slipway and photograph its diagonal line down to the water without blocking boat access.",
+      "extraFaq": {
+        "q": "Why was a slipway built in this little bay?",
+        "a": "It served as a landing point for lighthouse supplies. From above the ramp you can see how the cove shelters the landing."
+      },
+      "stewardship": "Brough Bay Association owns the slipway access road and adjoining area. Keep the slipway clear for boats.",
+      "routeEnd": "Head back up the slipway approach and rejoin the B855. Use the headland road from there if continuing to Dunnet Head."
     },
     "zh": {
       "name": "布罗湾",
@@ -776,11 +1288,21 @@
       "route": "在布罗附近转向海边，由公共通道到海湾。先从上方看下水坡道与海面，再按现场情况决定走多远。",
       "feature": "下水坡道正对彭特兰海峡。站在入口附近干燥地面上，能看清陆地如何给小湾挡风。",
       "operator": "",
-      "access": "",
+      "access": "由邓尼特沿 B855 朝岬角走，在布罗转向下水坡道。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "布罗湾的石砌下水坡道与邓尼特角灯塔建设同期，用于卸运物资。坡道和避风小湾共同说明了这里为何适合作为登陆点。",
+      "photoTip": "在坡道上方拍摄石坡斜向伸入水面的线条，给船只保留通道。",
+      "extraFaq": {
+        "q": "小海湾为何会修下水坡道？",
+        "a": "坡道曾是灯塔物资的登陆点。站在坡道上方，可以看出小湾怎样为靠岸提供遮蔽。"
+      },
+      "stewardship": "坡道入口道路及相邻地带由布罗湾协会持有。请给船只留出下水坡道。",
+      "routeEnd": "从坡道入口方向上坡返回 B855。如果还要去邓尼特角，再沿岬角公路继续前行。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://ports.org.uk/port.asp?id=530",
+    "mapName": "Brough Harbour Slipway"
   },
   {
     "slug": "st-johns-loch",
@@ -793,9 +1315,17 @@
       "route": "Approach the loch from the Dunnet area and use public viewpoints. Keep clear of private gates and follow the fishery’s access arrangements for angling.",
       "feature": "The low freshwater shore is a change from the sea cliffs. Watch the water from a distance and use binoculars to avoid disturbing birds.",
       "operator": "",
-      "access": "",
+      "access": "Use the A836 to reach Dunnet and choose a lawful public viewpoint near the loch. Fishery access has its own arrangements.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "St John’s Loch is an inland freshwater stop near Dunnet. Its low banks and open water contrast with the nearby sea cliffs, and the loch has a longstanding association with trout fishing.",
+      "photoTip": "From firm public ground, use a longer lens to watch water birds across the loch without following them along the bank.",
+      "extraFaq": {
+        "q": "Does a shoreline visit include fishing rights?",
+        "a": "Plan shore viewing and fishing separately. Ask the local fishery about permission and access before bringing a rod."
+      },
+      "stewardship": "Dounreay Fly Fishing Association publishes information on fishing access here. Arrange any fishing permission separately from shore viewing.",
+      "routeEnd": "Return by the public approach and use the signed road towards Dunnet Bay if you plan to contrast the freshwater loch with the coast."
     },
     "zh": {
       "name": "圣约翰湖",
@@ -803,11 +1333,21 @@
       "route": "从邓尼特一带接近湖泊，使用公共观景点。避开私人门闸，垂钓时按渔场的通行安排进入。",
       "feature": "低平的淡水湖岸与附近海崖形成反差。从稍远处用望远镜观察水面，减少对鸟类的干扰。",
       "operator": "",
-      "access": "",
+      "access": "沿 A836 到邓尼特，在湖边选择开放的公共观景点。垂钓入口另有安排。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "圣约翰湖是邓尼特附近的内陆淡水湖。低缓湖岸与开阔水面和附近海崖形成对比，湖泊长期用于鳟鱼垂钓。",
+      "photoTip": "站在坚实的公共地面上，可用长焦观察湖对面的水鸟，避免沿湖岸追近。",
+      "extraFaq": {
+        "q": "到湖边就可以垂钓吗？",
+        "a": "湖边观景与垂钓应分别安排。携钓具前往之前，先向当地渔场询问许可与入口。"
+      },
+      "stewardship": "敦雷飞蝇钓协会公布本湖的垂钓通行信息。岸边观景与垂钓许可请分别安排。",
+      "routeEnd": "循公共通道返回。想将淡水湖与海岸安排在一起，可接有标识的道路前往邓尼特湾。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://dffa.co.uk/lochs-and-bookings/loch-information/?id=29",
+    "mapName": "St John’s Loch Dunnet"
   },
   {
     "slug": "watten-loch",
@@ -820,9 +1360,17 @@
       "route": "Approach from Watten and choose a signed public access point. Check the local angling arrangements before bringing fishing equipment or planning a boat outing.",
       "feature": "The broad inland loch opens up beautifully in side light. A high shoreline viewpoint gives room for the water and Caithness skyline in the same photograph.",
       "operator": "",
-      "access": "",
+      "access": "Take the A882 to Watten. Use the access point indicated by the fishery if you are visiting to fish.",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Loch Watten is a broad freshwater loch beside the village of Watten. It is known for trout fishing, with open water and reed or grass margins shaping the views from the shore.",
+      "photoTip": "Use an established lakeside viewpoint and keep the low skyline in frame. Leave lanes and launching areas clear for anglers.",
+      "extraFaq": {
+        "q": "Where should I start if I want to fish?",
+        "a": "Contact the local fishery or the operator of the access point you plan to use about permits and any boat booking."
+      },
+      "stewardship": "Dounreay Fly Fishing Association publishes fishing information for Loch Watten. Check permission and any boat booking before travelling.",
+      "routeEnd": "After viewing the water, retrace the same access towards Watten rather than trying to link shoreline sections across private gates."
     },
     "zh": {
       "name": "沃滕湖",
@@ -830,11 +1378,21 @@
       "route": "从沃滕村前往，选择带标识的公共入口。携带渔具或计划乘船前，先查本地垂钓和用船安排。",
       "feature": "侧光下的湖面视野很开阔。从较高的湖岸观景点取景，可以把水面与凯斯内斯的地平线一起拍下。",
       "operator": "",
-      "access": "",
+      "access": "沿 A882 到沃滕。计划垂钓时，使用渔场指定的入口。",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "沃滕湖紧邻沃滕村，是一处开阔的淡水湖。这里以鳟鱼垂钓闻名，从岸边能看出开阔水域与芦苇、草岸的层次。",
+      "photoTip": "从既有湖畔观景点取景，将低平的天际线纳入画面，并给垂钓者留出车道和下水区域。",
+      "extraFaq": {
+        "q": "想钓鱼应从哪里问起？",
+        "a": "联系当地渔场或计划使用的入口运营方，询问钓鱼许可和船只预约。"
+      },
+      "stewardship": "敦雷飞蝇钓协会公布沃滕湖垂钓资料。出发前可查许可及船只预约安排。",
+      "routeEnd": "看过湖面后，沿原来的通道折返沃滕，沿公共通道返回，避开私人门闸相隔的湖岸地段。"
     },
-    "priceSource": ""
+    "priceSource": "",
+    "stewardshipSource": "https://dffa.co.uk/lochs-and-bookings/loch-information/?id=30",
+    "mapName": "Loch Watten"
   },
   {
     "slug": "staxigoe-harbour",
@@ -850,7 +1408,15 @@
       "operator": "",
       "access": "Via the coast road from Wick towards Noss Head",
       "hours": "",
-      "fee": ""
+      "fee": "",
+      "history": "Staxigoe’s stone harbour recalls the small-scale coastal fishing that preceded Wick’s industrial herring boom. Its sheltered basin is best understood alongside the village and the open shore to either side.",
+      "photoTip": "Look down from the public village approach for a view of the stonework wrapping around the basin. Leave the slipway clear.",
+      "extraFaq": {
+        "q": "How does this stop fit with Noss Head?",
+        "a": "Visit the village harbour first, then continue towards Noss Head for the lighthouse approach. Use a separate map search for each stop."
+      },
+      "stewardship": "The port directory lists Highland Council as the harbour owner. Keep the slipway and working area clear when looking over the basin.",
+      "routeEnd": "Return up the village approach above the basin. If continuing to Noss Head, use the separate road approach rather than crossing harbour working areas."
     },
     "zh": {
       "name": "斯塔克西戈港",
@@ -860,7 +1426,17 @@
       "operator": "",
       "access": "从威克沿通往诺斯角的海岸道路前往",
       "hours": "",
-      "fee": ""
-    }
+      "fee": "",
+      "history": "斯塔克西戈石砌小港保留了威克鲱鱼产业兴盛前的小规模沿岸渔业痕迹。把港池、村落和两侧开阔海岸放在一起看，更能理解小港的选址。",
+      "photoTip": "从村落通向港口的公共通道俯拍，可以看清石砌港墙如何围住港池。请保持下水坡道畅通。",
+      "extraFaq": {
+        "q": "怎样与诺斯角串游？",
+        "a": "先看村里的小港，再前往诺斯角灯塔通道。两个地点分别使用各自的地图搜索入口。"
+      },
+      "stewardship": "港口名录列明小港由高地议会持有。看港池时，请留出下水坡道及作业区域。",
+      "routeEnd": "沿港池上方的村道返回。继续去诺斯角时使用独立的公路入口，避开港口作业区。"
+    },
+    "stewardshipSource": "https://ports.org.uk/port.asp?id=581",
+    "mapName": "Staxigoe Harbour"
   }
 ]

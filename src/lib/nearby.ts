@@ -11,8 +11,9 @@ export function nearbyPhoto(slug: string) {
   return photoBySlug[slug];
 }
 
-export function placeMap(name: string, place: string) {
-  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${name}, ${place}, Scotland`);
+export function placeMap(name: string, place: string, address: string) {
+  const query = [name, address || place, 'Scotland'].join(', ');
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
 }
 
 export function nearbyCopy(locale: Locale) {
