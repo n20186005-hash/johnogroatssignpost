@@ -6,13 +6,7 @@ import { routing, type Locale } from '@/i18n/routing';
 import { nearbyCopy, nearbyPhoto, nearbyPlaces, placeMap } from '@/lib/nearby';
 import { faqPageSchema, hreflangAlternates, localizedUrl } from '@/lib/site';
 
-type Props = { params: Promise<{ locale: Locale; slug: string }> };
-
-export function generateStaticParams() {
-  return nearbyPlaces.map(({ slug }) => ({ slug }));
-}
-
-export const dynamicParams = false;
+type Props = { params: Promise<{ locale: Locale }> };
 
 function getPlace(locale: Locale, slug: string) {
   const entry = nearbyPlaces.find((place) => place.slug === slug);
@@ -20,8 +14,7 @@ function getPlace(locale: Locale, slug: string) {
   return entry;
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { locale, slug } = await params;
+async function placeMetadata(locale: Locale, slug: string): Promise<Metadata> {
   const place = getPlace(locale, slug)[locale];
   const path = `/nearby/${slug}`;
   const canonical = localizedUrl(locale, path);
@@ -33,8 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ...(photo && { images: [{ url: photo.path, alt: place.name }] }) } };
 }
 
-export default async function PlacePage({ params }: Props) {
-  const { locale, slug } = await params;
+function PlacePage({ locale, slug }: { locale: Locale; slug: string }) {
   const entry = getPlace(locale, slug);
   setRequestLocale(locale);
   const place = entry[locale];
@@ -105,4 +97,15 @@ export default async function PlacePage({ params }: Props) {
       <a href={`/${locale}/nearby`} className="underline" style={{ color: 'var(--accent)' }}>{m.index}</a>
     </article>
   </NearbyLayout>;
+}
+
+export function nearbyPlaceRoute(slug: string) {
+  return {
+    async generateMetadata({ params }: Props): Promise<Metadata> {
+      return placeMetadata((await params).locale, slug);
+    },
+    async Page({ params }: Props) {
+      return <PlacePage locale={(await params).locale} slug={slug} />;
+    },
+  };
 }
