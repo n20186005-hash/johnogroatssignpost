@@ -6,6 +6,7 @@ import type { Metadata } from 'next';
 import PwaRegister from '@/components/PwaRegister';
 import {
   ATTRACTION_FULL_NAME,
+  ATTRACTION_SHORT_NAME,
   CITY_NAME,
   COUNTRY_NAME,
   GA4_ID,

@@ -1,39 +1,17 @@
 import type { MetadataRoute } from 'next';
+import { nearbyPlaces } from '@/lib/nearby';
 import { hreflangAlternates, localizedUrl } from '@/lib/site';
+import { routing } from '@/i18n/routing';
 
-const TOPICS = [
-  'visit-john-o-groats',
-  'john-o-groats-parking',
-  'john-o-groats-restaurants',
-  'john-o-groats-shops',
+const paths = [
+  '', '/visit-john-o-groats', '/john-o-groats-parking', '/john-o-groats-restaurants',
+  '/john-o-groats-shops', '/nearby', '/privacy-policy', '/terms-of-service', '/cookie-settings',
+  ...nearbyPlaces.map(({ slug }) => `/nearby/${slug}`),
 ];
 
-const LEGAL = ['privacy-policy', 'terms-of-service', 'cookie-settings'];
-
 export default function sitemap(): MetadataRoute.Sitemap {
-  const entries: MetadataRoute.Sitemap = [];
-
-  // Homepage (en + zh expressed via hreflang alternates)
-  entries.push({
-    url: localizedUrl('en'),
-    alternates: { languages: hreflangAlternates() },
-  });
-
-  // Topic / long-tail pages
-  for (const slug of TOPICS) {
-    entries.push({
-      url: localizedUrl('en', `/${slug}`),
-      alternates: { languages: hreflangAlternates(`/${slug}`) },
-    });
-  }
-
-  // Legal pages
-  for (const slug of LEGAL) {
-    entries.push({
-      url: localizedUrl('en', `/${slug}`),
-      alternates: { languages: hreflangAlternates(`/${slug}`) },
-    });
-  }
-
-  return entries;
+  return paths.flatMap((path) => routing.locales.map((locale) => ({
+    url: localizedUrl(locale, path),
+    alternates: { languages: hreflangAlternates(path) },
+  })));
 }

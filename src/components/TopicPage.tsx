@@ -1,5 +1,10 @@
 import { useTranslations, useLocale } from 'next-intl';
-import { faqPageSchema, localizedUrl } from '@/lib/site';
+import Footer from './Footer';
+import LanguageToggle from './LanguageToggle';
+import ThemeToggle from './ThemeToggle';
+import { nearbyCopy } from '@/lib/nearby';
+import type { Locale } from '@/i18n/routing';
+import { faqPageSchema, localizedUrl, MAPS_SHARE_URL, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/site';
 
 export type TopicKey = 'visitJohnOGroats' | 'parking' | 'restaurants' | 'shops';
 
@@ -19,8 +24,17 @@ export const TOPIC_ORDER: TopicKey[] = [
 
 export default function TopicPage({ topicKey }: { topicKey: TopicKey }) {
   const t = useTranslations(`topics.${topicKey}`);
+  const topics = useTranslations('topics');
   const locale = useLocale();
   const prefix = `/${locale}`;
+  const zh = locale === 'zh';
+  const nearby = nearbyCopy(locale as Locale);
+  const details = {
+    visitJohnOGroats: zh ? '从 A99 公路抵达约翰奥格罗茨后，按 John o’ Groats Harbour 路标走到港口广场，再沿海滨步行至路标。' : 'From the A99, follow signs for John o’ Groats Harbour to the waterfront square, then walk along the shore to the signpost.',
+    parking: zh ? '驾车到港口广场前，按滨水区公共停车标识转入停车场。按场内标牌确认当日收费，在泊位内停妥后步行往路标。' : 'Follow the waterfront public parking signs before the harbour square. Check the tariff board after parking in a marked bay and continue on foot towards the signpost.',
+    restaurants: zh ? '步行从路标回到港口广场一带找餐饮。各店分别营业，乘船当天可以先确认厨房供餐时段，再安排往返。' : 'Walk back from the signpost to the harbour square for food. Businesses set their own hours, so check kitchen service times before fitting a meal around a ferry departure.',
+    shops: zh ? '从路标沿滨水步行区回到村内店铺集中处。各店分别营业，返程前购物可提前看店门口的营业时间。' : 'Walk back from the signpost along the waterfront towards the village shops. Each shop sets its own hours, so check the door signs if you plan to shop before leaving.',
+  }[topicKey];
 
   const sections = (t.raw('sections') as Array<{ id: string; title: string; content: string }>) ?? [];
   const faq = (t.raw('faq') as Array<{ q: string; a: string }>) ?? [];
@@ -51,6 +65,12 @@ export default function TopicPage({ topicKey }: { topicKey: TopicKey }) {
         />
       )}
 
+      <header style={{ background: 'var(--bg-secondary)', borderBottom: '1px solid var(--border-color)' }}>
+        <div className="max-w-6xl mx-auto flex items-center justify-between gap-3 px-4 sm:px-6 py-3">
+          <a href={prefix} className="font-display text-lg font-semibold">{zh ? '约翰奥格罗茨路标' : 'John o’ Groats Signpost'}</a>
+          <div className="flex items-center gap-2"><LanguageToggle /><ThemeToggle /></div>
+        </div>
+      </header>
       <article className="section-padding" style={{ background: 'var(--bg-primary)' }}>
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           {/* Breadcrumb */}
@@ -72,6 +92,16 @@ export default function TopicPage({ topicKey }: { topicKey: TopicKey }) {
             {t('intro')}
           </p>
           <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
+
+          <section className="mb-10 rounded-xl p-5" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+            <h2 className="font-display text-xl font-semibold mb-3">{nearby.info}</h2>
+            <p>{zh ? '约翰奥格罗茨港口一带，苏格兰威克 KW1 4YR' : 'John o’ Groats harbour area, Wick KW1 4YR, Scotland'}</p>
+            <p className="mt-2">{details}</p>
+            <p className="mt-2">{zh ? '场地管理由各设施负责，停车按停车场标牌，餐饮与商店按店家公告，乘船按渡轮运营方安排。' : 'Visitor arrangements are set by each facility. Follow car park signage, individual business notices and the ferry operator’s instructions.'}</p>
+            <a className="inline-block mt-2 underline" href={MAPS_SHARE_URL} style={{ color: 'var(--accent)' }}>
+              {zh ? '路标 Google 评分' : 'Signpost Google rating'} {GOOGLE_RATING} ({GOOGLE_REVIEW_COUNT.toLocaleString(zh ? 'zh-CN' : 'en-GB')}) · {nearby.map}
+            </a>
+          </section>
 
           {/* Sections */}
           <div className="space-y-10">
@@ -115,6 +145,7 @@ export default function TopicPage({ topicKey }: { topicKey: TopicKey }) {
             </section>
           )}
 
+          <a href={`${prefix}/nearby`} className="inline-block mt-10 underline" style={{ color: 'var(--accent)' }}>{nearby.index}</a>
           {/* Related guides */}
           <section className="mt-14">
             <h2
@@ -139,10 +170,10 @@ export default function TopicPage({ topicKey }: { topicKey: TopicKey }) {
                   }}
                 >
                   <span className="font-semibold" style={{ color: 'var(--text-primary)' }}>
-                    {t(`${k}.title`)}
+                    {topics(`${k}.title`)}
                   </span>
                   <p className="text-sm mt-1 leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-                    {t(`${k}.intro`)}
+                    {topics(`${k}.intro`)}
                   </p>
                 </a>
               ))}
@@ -150,6 +181,7 @@ export default function TopicPage({ topicKey }: { topicKey: TopicKey }) {
           </section>
         </div>
       </article>
+      <Footer />
     </>
   );
 }
