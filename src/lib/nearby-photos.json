@@ -222,5 +222,33 @@
     "credit": "",
     "license": "Public domain",
     "licenseUrl": ""
+  },
+  "gills-bay-ferry-terminal": {
+    "path": "/nearby/gills-bay-ferry-terminal.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gills_Bay_ferry_terminal_-_geograph.org.uk_-_2146512.jpg",
+    "credit": "Leo",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "st-margarets-hope-ferry-terminal": {
+    "path": "/nearby/st-margarets-hope-ferry-terminal.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferry_pier_at_St_Margaret%27s_Hope_-_geograph.org.uk_-_2047194.jpg",
+    "credit": "David Martin",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "hoxa-head": {
+    "path": "/nearby/hoxa-head.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Balfour_Battery_on_Hoxa_Head_-_geograph.org.uk_-_4474950.jpg",
+    "credit": "Oliver Dixon",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "italian-chapel": {
+    "path": "/nearby/italian-chapel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Italian_Chapel,_Orkney_(Exterior)_(2926632589).jpg",
+    "credit": "John Haslam from Dornoch, Scotland",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
   }
 }
