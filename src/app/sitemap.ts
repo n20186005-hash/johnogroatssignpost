@@ -7,6 +7,7 @@ const paths = [
   '', '/visit-john-o-groats', '/john-o-groats-parking', '/john-o-groats-restaurants',
   '/john-o-groats-shops', '/nearby', '/privacy-policy', '/terms-of-service', '/cookie-settings',
   ...nearbyPlaces.map(({ slug }) => `/nearby/${slug}`),
+  '/nearby/dunnet-forest',
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

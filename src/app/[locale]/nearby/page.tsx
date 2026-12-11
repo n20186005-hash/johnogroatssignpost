@@ -26,6 +26,13 @@ export default async function Nearby({ params }: Props) {
     <h1 className="font-display text-4xl font-bold mb-4">{m.index}</h1>
     <p className="mb-8 text-lg">{m.description}</p>
     <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <li className="rounded-xl overflow-hidden" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+        <a href={`/${locale}/nearby/dunnet-forest`} className="block hover:underline">
+          <img className="w-full aspect-video object-cover" src="/nearby/dunnet-forest.jpg" alt={locale === 'zh' ? '邓尼特森林边界，2008 年' : 'Dunnet Forest boundary, 2008'} loading="lazy" />
+          <div className="p-4"><h2 className="font-display text-xl font-semibold">{locale === 'zh' ? '邓尼特社区森林' : 'Dunnet Community Forest'}</h2>
+            <p style={{ color: 'var(--text-secondary)' }}>{locale === 'zh' ? '邓尼特 · 凯斯内斯' : 'Dunnet, Caithness'}</p></div>
+        </a>
+      </li>
       {nearbyPlaces.map((entry) => {
         const photo = nearbyPhoto(entry.slug);
         const place = entry[locale];
