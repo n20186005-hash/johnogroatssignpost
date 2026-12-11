@@ -1,0 +1,167 @@
+[
+  {
+    "slug": "pier-arts-centre",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pier%20Arts%20Centre%2C%2028-30%20Victoria%20Street%2C%20Stromness%20KW16%203AA",
+    "sources": [
+      {
+        "labelEn": "Pier Arts Centre — visitor access",
+        "labelZh": "Pier Arts Centre：入口与无障碍设施",
+        "url": "https://www.pierartscentre.com/visit/"
+      },
+      {
+        "labelEn": "Pier Arts Centre — the collection",
+        "labelZh": "Pier Arts Centre：馆藏介绍",
+        "url": "https://www.pierartscentre.com/collection"
+      },
+      {
+        "labelEn": "Pier Arts Centre — building history",
+        "labelZh": "Pier Arts Centre：建筑历史",
+        "url": "https://www.pierartscentre.com/buildings"
+      },
+      {
+        "labelEn": "Destination Orkney — the gallery",
+        "labelZh": "奥克尼旅游机构：艺术中心资料",
+        "url": "https://www.orkney.com/things/visitor-centres/listing/the-pier-arts-centre"
+      },
+      {
+        "labelEn": "NorthLink — Scrabster to Stromness route",
+        "labelZh": "NorthLink：斯克拉布斯特至斯特罗姆内斯航线",
+        "url": "https://www.northlinkferries.co.uk/route/scrabster-to-stromness-orkney/"
+      }
+    ],
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Pier_Arts_Centre,_Stromness_-_geograph.org.uk_-_7029519.jpg",
+      "credit": "Graeme Yuill / Geograph",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "captionEn": "The Victoria Street entrance to the Pier Arts Centre, photographed 9 September 2021.",
+      "captionZh": "Pier Arts Centre 的维多利亚街入口，摄于 2021 年 9 月 9 日。",
+      "path": "/nearby/pier-arts-centre.jpg",
+      "width": 2765,
+      "height": 4148
+    },
+    "en": {
+      "name": "Pier Arts Centre",
+      "description": "Visit the waterfront art gallery in Stromness: find the Victoria Street entrance, plan lift access and parking, and explore its collection and buildings.",
+      "intro": "The Pier Arts Centre puts modern and contemporary art into the historic waterfront of Stromness. It is a distinct indoor destination on Orkney Mainland, across the sea from Caithness. The collection began with Margaret Gardiner’s gift to Orkney in 1979 and now connects British Modernism with Orcadian and contemporary artists.",
+      "sections": [
+        [
+          "Find the entrance",
+          "Head to 28–30 Victoria Street, Stromness KW16 3AA. The street entrance is shown in the historical photograph. A practical sequence is to find the gallery first, ask staff which displays are open, and then explore the collection and changing exhibitions. Check the current programme rather than assuming a particular artwork will be on view."
+        ],
+        [
+          "Art to look for",
+          "The collection includes works by Barbara Hepworth, Ben Nicholson and Alfred Wallis, alongside Orcadian artists such as Sylvia Wishart and Stanley Cursiter. Its interest lies in comparing sculpture, colour and form across different generations. Select a few works to study closely rather than trying to make a checklist of every artist. Some works travel on loan, so the collection catalogue is not a guarantee of today’s display."
+        ],
+        [
+          "Buildings and a photo stop",
+          "The street-front house dates from the eighteenth century; the associated pier buildings served the town’s commercial waterfront. The centre reopened after redevelopment in 2007, when the older fabric was extended by Reiach & Hall. Look at the relationship between the narrow street frontage and harbour-side buildings. For a simple exterior photograph, stand safely on the street without blocking the doorway; ask staff about photography before taking gallery interiors or artworks."
+        ],
+        [
+          "Access and facilities",
+          "The entrance door is not automatic: knock if assistance is needed. Inside, a lift serves the gallery floors and accessible toilets are provided. There is no dedicated gallery car park; the operator points visitors towards Ferry Road parking. Plan the approach from there and contact staff beforehand if a particular mobility or equipment requirement determines whether you can visit."
+        ],
+        [
+          "Include it in an Orkney visit",
+          "Stromness has a ferry terminal and bus stop a short walk from Victoria Street. From Caithness, NorthLink’s Scrabster–Stromness service reaches this town; use that route’s own current timetable and booking information. A ticket to a different Orkney port requires a different onward journey. Allow separately for crossing arrangements, weather disruption and transport back to your accommodation; gallery opening times do not establish a viable same-day ferry connection."
+        ]
+      ],
+      "faq": [
+        [
+          "Where is the correct entrance?",
+          "Use the Victoria Street address, 28–30 Victoria Street, Stromness KW16 3AA. It is in the town centre rather than at the ferry terminal."
+        ],
+        [
+          "What does admission cost?",
+          "The gallery and Destination Orkney list free admission. Special activities or guided arrangements should be checked separately with staff."
+        ],
+        [
+          "When can I visit?",
+          "The regular published opening is Tuesday–Saturday, 10:30–17:00. Check the gallery’s additional opening notices and current exhibition programme for your date."
+        ],
+        [
+          "Can I use a lift?",
+          "The operator says the lift reaches all gallery floors. The entrance door is not automatic, so ask for help there if required."
+        ],
+        [
+          "Where can I park?",
+          "There is no dedicated venue car park. The gallery directs drivers towards Ferry Road parking; leave time for the walk to Victoria Street."
+        ],
+        [
+          "Are there accessible toilets?",
+          "Yes. The visitor information lists accessible toilets on the gallery floors. Contact the centre in advance about specific access needs."
+        ],
+        [
+          "Can I leave large bags?",
+          "There is no cloakroom. The gallery lists a coat rack used at the visitor’s own risk, so make another arrangement for bulky luggage rather than relying on staffed storage."
+        ],
+        [
+          "Should a large group book ahead?",
+          "The centre prefers advance notice from large groups. Contact its staff to discuss arrival and any guided visit rather than assuming a group tour is included in free admission."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "皮尔艺术中心",
+      "description": "奥克尼斯特罗姆内斯皮尔艺术中心游览指南：维多利亚街入口、现代艺术馆藏、建筑看点、电梯、停车与跨海交通安排。",
+      "intro": "皮尔艺术中心（Pier Arts Centre）将现代及当代艺术带进斯特罗姆内斯的历史滨水街区，是奥克尼主岛上一处独立的室内参观地点，与凯斯内斯隔海相望。馆藏始于玛格丽特·加德纳于 1979 年赠予奥克尼的艺术作品，如今也将英国现代主义与奥克尼本地及当代艺术联系起来。",
+      "sections": [
+        [
+          "找到正确入口",
+          "导航至斯特罗姆内斯维多利亚街 28–30 号，邮编 KW16 3AA。下方历史照片展示临街入口。可先找到艺术中心，向工作人员了解当天开放的展厅，再参观馆藏与临时展览。不要把馆藏目录当作某件作品当天必定在场的保证，行前先看现行展览安排。"
+        ],
+        [
+          "馆藏可以怎么看",
+          "馆藏包括芭芭拉·赫普沃斯、本·尼科尔森、阿尔弗雷德·沃利斯的作品，也包括西尔维娅·威沙特、斯坦利·柯西特等奥克尼艺术家。可围绕雕塑、色彩与形体进行对照，挑几件作品细看，不必逐个艺术家打卡。部分作品可能外借，因此资料中列出的馆藏并不等同于当天陈列。"
+        ],
+        [
+          "建筑与外观机位",
+          "临街房屋起源于十八世纪，后方码头建筑曾服务于当地的商业滨水区。艺术中心于 2007 年完成改造后重开，Reiach & Hall 为旧建筑增建了新的展览空间。可观察狭窄街面与港湾一侧建筑之间的关系。拍外观时在街边安全位置取景，不堵入口；如要拍室内或艺术作品，应先向馆员询问。"
+        ],
+        [
+          "无障碍与现场设施",
+          "入口不是自动门，需要协助时可敲门求助。馆方说明电梯通达各层展厅，并设无障碍厕所。中心没有专属停车场，馆方指向 Ferry Road 一带的停车安排。需要从停车位置步行到维多利亚街；若出行取决于某项具体设备或行动条件，先向馆员确认。"
+        ],
+        [
+          "如何放进奥克尼行程",
+          "斯特罗姆内斯渡轮码头及公交站距离维多利亚街不远。从凯斯内斯跨海时，NorthLink 的斯克拉布斯特—斯特罗姆内斯航线抵达本镇，应查这一条航线的现行船期和订票条件。抵达其他奥克尼港口则是另一段陆路接驳，不能混算。请单独预留航程安排、天气变动及返回住宿地的交通；艺术中心开门并不证明当天轮渡往返一定可行。"
+        ]
+      ],
+      "faq": [
+        [
+          "应从哪里进入？",
+          "使用维多利亚街 28–30 号、Stromness KW16 3AA 的地址。艺术中心位于镇内，不在渡轮码头建筑里。"
+        ],
+        [
+          "门票多少钱？",
+          "馆方与奥克尼旅游机构列为免费入场。特别活动或导览安排需另向工作人员确认。"
+        ],
+        [
+          "通常什么时候开放？",
+          "常规公布时间为周二至周六 10:30–17:00。请按到访日期再查额外开放公告和现行展览安排。"
+        ],
+        [
+          "可以使用电梯吗？",
+          "馆方说明电梯通达各层展厅。入口并非自动门，如需协助，可在门口求助。"
+        ],
+        [
+          "停车应怎么安排？",
+          "艺术中心没有专属停车场。馆方指向 Ferry Road 一带停车点，需给步行到维多利亚街留时间。"
+        ],
+        [
+          "有没有无障碍厕所？",
+          "有。访客资料说明展厅楼层设有无障碍厕所。若有具体使用或通行需求，建议到访前联系中心。"
+        ],
+        [
+          "大件行李能寄存吗？",
+          "馆内没有寄存室。资料列有供访客自行承担保管风险的衣帽架，因此不要依赖有人看管的大件行李存放。"
+        ],
+        [
+          "大团体要提前联系吗？",
+          "中心希望大型团体提前通知。请与馆员讨论抵达及导览安排，不要把免费入场理解为包含团体讲解。"
+        ]
+      ]
+    },
+    "checkedAt": "2026-12-11"
+  }
+]

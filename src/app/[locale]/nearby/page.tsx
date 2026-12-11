@@ -5,6 +5,7 @@ import NearbyLayout from '@/components/NearbyLayout';
 import { nearbyCopy, nearbyPhoto, nearbyPlaces } from '@/lib/nearby';
 import { hreflangAlternates, localizedUrl } from '@/lib/site';
 import { routing, type Locale } from '@/i18n/routing';
+import { expansionPlaces } from '@/lib/nearby-expansion';
 
 type Props = { params: Promise<{ locale: Locale }> };
 
@@ -33,6 +34,13 @@ export default async function Nearby({ params }: Props) {
             <p style={{ color: 'var(--text-secondary)' }}>{locale === 'zh' ? '邓尼特 · 凯斯内斯' : 'Dunnet, Caithness'}</p></div>
         </a>
       </li>
+      {expansionPlaces.map((entry) => <li key={entry.slug} className="rounded-xl overflow-hidden" style={{ background: 'var(--card-bg)', border: '1px solid var(--border-color)' }}>
+        <a href={`/${locale}/nearby/${entry.slug}`} className="block hover:underline">
+          <img className="w-full aspect-video object-cover" src={entry.photo.path} alt={locale === 'zh' ? entry.photo.captionZh : entry.photo.captionEn} loading="lazy" />
+          <div className="p-4"><h2 className="font-display text-xl font-semibold">{entry[locale].name}</h2><p style={{ color: 'var(--text-secondary)' }}>{entry[locale].description}</p></div>
+        </a>
+        <p className="px-4 pb-4 text-sm"><a className="underline" href={entry.photo.source}>{entry.photo.credit}</a> · <a className="underline" href={entry.photo.licenseUrl}>{entry.photo.license}</a></p>
+      </li>)}
       {nearbyPlaces.map((entry) => {
         const photo = nearbyPhoto(entry.slug);
         const place = entry[locale];
