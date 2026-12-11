@@ -163,5 +163,467 @@
       ]
     },
     "checkedAt": "2026-12-11"
+  },
+  {
+    "slug": "castlehill-heritage-centre",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Castlehill%20Heritage%20Centre%2C%20Harbour%20Road%2C%20Castletown%20KW14%208TG",
+    "sources": [
+      {
+        "labelEn": "Castletown Heritage Society — planning, facilities and access",
+        "labelZh": "卡斯尔敦遗产协会：行前安排、设施与无障碍",
+        "url": "https://www.castletownheritage.co.uk/plan-your-visit/"
+      },
+      {
+        "labelEn": "Castletown Heritage Society — heritage centre and collections",
+        "labelZh": "卡斯尔敦遗产协会：中心与馆藏",
+        "url": "https://www.castletownheritage.co.uk/heritage-centre/"
+      },
+      {
+        "labelEn": "Castletown Heritage Society — current notices",
+        "labelZh": "卡斯尔敦遗产协会：最新公告",
+        "url": "https://www.castletownheritage.co.uk/news/"
+      }
+    ],
+    "en": {
+      "name": "Castlehill Heritage Centre",
+      "description": "Explore Castletown’s flagstone, wartime and village history at Castlehill, with donation admission, an accessible courtyard and practical Harbour Road arrival advice.",
+      "intro": "Castlehill Heritage Centre explains how a small Caithness village became linked to paving stone exports, wartime aviation and changing local industries. The museum occupies restored eighteenth-century farm buildings on the northern edge of Castletown. It is a separate indoor attraction from the nearby harbour and flagstone trail, so plan the centre around its limited afternoon opening rather than treating every outdoor stop as part of one admission.",
+      "sections": [
+        [
+          "Arriving from the north coast",
+          "Follow the Castlehill Heritage Centre signs from the A836 in Castletown, opposite the village SPAR shop, to Harbour Road, KW14 8TG. The operator provides free parking directly opposite the centre, with designated accessible spaces beside the entrance. If arriving by bus, use a current journey planner for the Castletown Drill Hall stop, then follow the signed approach. Do not use an old route number as proof of a service on your date."
+        ],
+        [
+          "What makes the collection distinctive",
+          "Start with the flagstone story: James Traill developed the Castlehill Pavement Works and its exporting harbour from the 1790s. Then compare the displays about RAF Castletown with those about agricultural, maritime and domestic life. One important object is a Rolls-Royce Merlin engine recovered from a local bog in 1990, associated with a Hurricane stationed at RAF Castletown in 1941. Ask the volunteers how its recovery relates to the aircraft’s wartime story."
+        ],
+        [
+          "A practical visit sequence",
+          "Begin at reception and ask which themed exhibition is current. Look first at the industrial material, then give the aviation display time of its own, and finish in the enclosed Heritage Garden when available. The displays change, and practical craft workshops are advertised separately; neither a workshop nor a particular temporary display should be assumed to accompany an ordinary visit."
+        ],
+        [
+          "Facilities and access",
+          "The centre and garden are step-free, with picnic tables in the sheltered courtyard and a small retail area. There is no ordinary café, so bring a packed lunch if that suits your plans, or arrange food in the village separately. The access statement supplies more detailed measurements; contact the volunteers before travelling if a particular wheelchair, doorway width or support arrangement matters to your visit."
+        ],
+        [
+          "A photograph and onward plans",
+          "The converted farm buildings and Castlehill Heritage sign make a useful exterior subject. Choose a safe position off the road and leave the gate clear; ask before photographing displays or other visitors. Castletown can be combined with a separate visit to Dunnet Forest or Dunnet Bay, but check each place independently and leave enough time to return during the museum’s published session."
+        ]
+      ],
+      "faq": [
+        [
+          "When does it usually open?",
+          "The operator lists Wednesday, Saturday and Sunday afternoons, 14:00–16:00, throughout the year except Christmas Day and New Year’s Day. Recheck current notices before travelling."
+        ],
+        [
+          "Is there a fixed ticket price?",
+          "Entry is by donation. The centre says it accepts cash, cards and major phone payment apps; separately arranged events may have their own conditions."
+        ],
+        [
+          "Where should I park?",
+          "Use the free parking directly opposite the centre on Harbour Road. Dedicated accessible spaces are beside the entrance; avoid blocking the gate or neighbouring access."
+        ],
+        [
+          "Can a wheelchair user visit the garden too?",
+          "The operator describes both the centre and Heritage Garden as step-free and accessible. Consult its detailed access statement and contact staff about individual requirements."
+        ],
+        [
+          "Is there a café?",
+          "No regular café operates at the centre. Picnic tables are available in the courtyard, while occasional advertised refreshments are separate from the ordinary facilities."
+        ],
+        [
+          "Can a group visit outside normal hours?",
+          "The society welcomes special-interest groups and large parties by prior arrangement. Contact it before fixing the journey; an out-of-hours visit is not guaranteed simply by turning up."
+        ],
+        [
+          "May I bring a dog?",
+          "The centre says assistance dogs and well-behaved pet dogs are welcome. Keep your dog under control and ask volunteers about any arrangements during a particular event."
+        ],
+        [
+          "What should I prioritise on a short visit?",
+          "Focus on the local flagstone story and the recovered Merlin engine, then ask volunteers about one current exhibition. The nearby outdoor harbour is a separate stop, not a replacement for time inside."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "卡斯尔希尔遗产中心",
+      "description": "卡斯尔敦卡斯尔希尔遗产中心游览指南：石板产业、战时航空与村落历史，附捐款入场、无障碍庭院和 Harbour Road 停车说明。",
+      "intro": "卡斯尔希尔遗产中心（Castlehill Heritage Centre）讲述凯斯内斯小村如何与石板出口、战时航空和地方工业变化相联系。展馆利用卡斯尔敦北缘修复后的十八世纪农场建筑，是与附近港口、石板产业步道不同的室内景点。请按有限的下午开放时段安排，不要把周围所有户外地点视为同一次入场参观。",
+      "sections": [
+        [
+          "从北岸公路抵达",
+          "在卡斯尔敦 A836 公路旁，按村内 SPAR 商店对面的遗产中心路标前往 Harbour Road，邮编 KW14 8TG。馆方说明中心正对面设免费停车区，入口附近另有无障碍车位。若乘公交，先查当前行程规划器到 Castletown Drill Hall 的班次，再沿路标前行；旧资料中的线路编号不能证明到访当天仍有相同服务。"
+        ],
+        [
+          "馆藏为什么值得专程看",
+          "先了解石板产业：James Traill 从十八世纪九十年代开始发展 Castlehill 石板加工场及出口港口。再把 RAF Castletown 的展陈与农业、海事、日常生活内容对照。一件重要展品是 1990 年从当地泥炭地回收的劳斯莱斯 Merlin 发动机，与 1941 年驻扎于此的一架 Hurricane 战斗机有关。可请志愿者解释回收过程和飞机经历之间的联系。"
+        ],
+        [
+          "建议的参观顺序",
+          "先在接待处问当天的主题展，再看产业材料，为航空展留出独立时间，最后视现场情况走进围合式遗产花园。主题展会更换，传统工艺等动手工作坊另行公布，普通到访不代表一定包含工作坊，也不能保证某个临展一直开放。"
+        ],
+        [
+          "设施与通行条件",
+          "中心和花园为无台阶通行，较避风的庭院设野餐桌，也有小型售卖区。馆内没有日常经营的咖啡馆；可自行安排便当，或另在村里解决餐食。官方无障碍声明提供更细的尺寸信息，若轮椅规格、门宽或协助条件会影响出行，请先联系志愿者。"
+        ],
+        [
+          "外观取景和下一站",
+          "旧农场建筑及 Castlehill Heritage 招牌适合作为外观主体。请在离开车行道的安全位置拍摄，给入口留通道；拍展品或其他访客前先询问。卡斯尔敦可与邓尼特森林、邓尼特海湾等独立停靠点组合，但要分别查资料，保证在展馆公布的开放时段内抵达。"
+        ]
+      ],
+      "faq": [
+        [
+          "通常什么时候开放？",
+          "馆方公布全年周三、周六、周日 14:00–16:00 开放，圣诞节和元旦除外。出发前仍应查看当天公告。"
+        ],
+        [
+          "有固定门票价格吗？",
+          "采用捐款入场。馆方说明可使用现金、银行卡及主要手机支付；另行组织的活动需单独确认条件。"
+        ],
+        [
+          "车应停在哪里？",
+          "可使用 Harbour Road 上中心正对面的免费停车区，入口附近有指定无障碍车位。不要堵住大门或邻近通道。"
+        ],
+        [
+          "轮椅使用者也能到花园吗？",
+          "馆方将中心和遗产花园都列为无台阶、可通行区域。请先看详细无障碍声明，并联系工作人员核对个人设备或协助需求。"
+        ],
+        [
+          "馆里有咖啡馆吗？",
+          "没有日常咖啡馆。庭院设野餐桌，偶尔另行公布的茶点活动不等同于普通开放日的常设餐饮。"
+        ],
+        [
+          "团体能约平时之外的时间吗？",
+          "协会接受特殊兴趣团体和大型团队提前联系安排。请在定行程前取得确认，不能直接到场就假定会开门。"
+        ],
+        [
+          "可以带狗吗？",
+          "中心说明欢迎辅助犬及行为良好的宠物犬。请控制好犬只，并就具体活动当天的安排询问志愿者。"
+        ],
+        [
+          "时间有限应先看什么？",
+          "可先看当地石板产业和回收的 Merlin 发动机，再选一个当天主题展向志愿者了解。附近户外港口是另一处停靠点，不能代替馆内参观。"
+        ]
+      ]
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Castlehill_Heritage_Centre_-_geograph.org.uk_-_7081574.jpg",
+      "credit": "N Chadwick / Geograph",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "captionEn": "Castlehill Heritage Centre beside Harbour Road, photographed 16 August 2021.",
+      "captionZh": "Harbour Road 旁的卡斯尔希尔遗产中心，摄于 2021 年 8 月 16 日。",
+      "path": "/nearby/castlehill-heritage-centre.jpg",
+      "width": 1024,
+      "height": 684
+    },
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "slug": "canisbay-church",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Canisbay%20Parish%20Church%2C%20Canisbay%2C%20Wick%20KW1%204YJ%2C%20Scotland",
+    "sources": [
+      {
+        "labelEn": "Pentland Parish — Canisbay Church visitor information",
+        "labelZh": "Pentland 教区：卡尼斯贝教堂访客资料",
+        "url": "https://www.pentlandparish.org.uk/directory/canisbay-church"
+      },
+      {
+        "labelEn": "Highland Council — Canisbay Parish Church historic record",
+        "labelZh": "高地议会：卡尼斯贝教堂历史建筑记录",
+        "url": "https://her.highland.gov.uk/Monument/MHG1723"
+      },
+      {
+        "labelEn": "Scotland’s Churches Trust — architecture and historic memorials",
+        "labelZh": "苏格兰教堂信托：建筑与历史纪念物",
+        "url": "https://www.scotlandschurchestrust.org.uk/church/canisbay-church/"
+      },
+      {
+        "labelEn": "Doors Open Days — September 2026 event and hall facilities",
+        "labelZh": "开放日：2026 年 9 月活动及教堂礼堂设施",
+        "url": "https://www.doorsopendays.org.uk/regions/highland-caithness-sutherland/canisbay-church"
+      }
+    ],
+    "en": {
+      "name": "Canisbay Church",
+      "description": "Plan a respectful visit to Canisbay Church near John o’ Groats, with seasonal interior access, entrance steps, parking and the historic Groat memorial.",
+      "intro": "Canisbay Church is a working parish church on the Pentland Firth coast, along the A836 west of John o’ Groats. Its white exterior and tower provide a compact architectural stop distinct from the Castle of Mey. The congregation publishes seasonal visitor access, so an interior visit requires a different plan from simply passing the church on a winter road trip.",
+      "sections": [
+        [
+          "Start at the church gate",
+          "Find Canisbay Parish Church using the parish’s address, Canisbay, Wick KW1 4YJ. Use the adjacent roadside parking or the church hall parking across the road only where permitted, leaving entrances clear. Pause at the gate to check notices before walking towards the building; worship and other church activities take priority over sightseeing."
+        ],
+        [
+          "Read the building before entering",
+          "From the approach, look at the plain exterior and the contrast between the pointed openings in the gables and the square-headed windows in the side walls. The Highland historic record describes an older church altered over several periods, rather than one building preserved unchanged from a single date. Its north and south transepts give it a cross-shaped plan."
+        ],
+        [
+          "Look for the Groat connection",
+          "Scotland’s Churches Trust identifies a John de Groat stone dated 1568 in the vestibule. If the interior is open, make this a focused stop and follow any instructions about photography. The historic record also notes Groat family monuments. Do not confuse these memorials with the modern John o’ Groats signpost: they belong to the parish church’s own history."
+        ],
+        [
+          "A short, considerate visiting sequence",
+          "Begin with an exterior view from the entrance approach, keeping other visitors’ passage clear. Enter only if the door and notices permit; look for the vestibule memorial, then step back outside to understand the cross-shaped building. A photograph from the approach can include the tower and churchyard without climbing walls or standing on graves. Leave by the same visitor approach."
+        ],
+        [
+          "Seasonal access and practical limits",
+          "The parish and the Churches Trust both describe Easter-to-October interior visiting, but their clock times differ. Use the parish’s current notice or contact the congregation before a journey that depends on entering. The 2026 Doors Open Days listing offered toilets and refreshments in the hall across the road for that event; it does not establish everyday facilities."
+        ]
+      ],
+      "faq": [
+        [
+          "Is the church open to visitors in winter?",
+          "The parish’s published visitor season is Easter to October. Do not assume ordinary winter interior access; contact the parish if entering is essential."
+        ],
+        [
+          "Can I visit during a service?",
+          "This remains a place of worship. Check the parish programme, and arrange sightseeing around services rather than entering to photograph a service in progress."
+        ],
+        [
+          "Is the entrance step-free?",
+          "The parish describes a wide approach with a gentle gradient, followed by two steps at the front door. Contact the congregation about individual access needs before travelling."
+        ],
+        [
+          "Where can I park?",
+          "The parish identifies roadside parking next to the church and additional parking at its hall across the road. Obey current signs and avoid obstructing local traffic or the gate."
+        ],
+        [
+          "What historic object should I look for inside?",
+          "The Churches Trust lists the John de Groat stone of 1568 in the vestibule. Its visibility depends on the church being open and the area accessible on the day."
+        ],
+        [
+          "Are toilets and refreshments always available?",
+          "They were advertised in the hall for the September 2026 Open Days event. Regular daily availability is not confirmed by that event listing; ask the parish if you need those facilities."
+        ],
+        [
+          "Why do different websites give different hours?",
+          "Both sources agree on seasonal visiting, but their daily hours differ. For a time-sensitive visit, use the parish’s current information and check local notices rather than relying on an older directory."
+        ],
+        [
+          "Do I need a ferry to reach it?",
+          "No. Canisbay is on mainland Caithness along the A836. This is a road-based stop near John o’ Groats, separate from any Orkney sailing itinerary."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "卡尼斯贝教堂",
+      "description": "卡尼斯贝教堂行前指南：确认季节性室内开放、入口台阶、停车与 Groat 家族纪念物，安排约翰奥格罗茨附近的安静文化停靠。",
+      "intro": "卡尼斯贝教堂是彭特兰海峡沿岸仍在使用的堂区教堂，位于约翰奥格罗茨以西的 A836 公路旁。白色外墙与塔楼适合安排一次简短建筑参观，与梅伊城堡是不同地点。堂区公布的是季节性访客开放，因此冬季路过与计划进入室内，需要分别安排。",
+      "sections": [
+        [
+          "从教堂入口开始",
+          "以堂区公布的地址 Canisbay, Wick KW1 4YJ 定位教堂。按现场许可使用教堂旁路边停车位置，或道路对面礼堂的停车位，不要挡住出入口。先在大门处看访客告示，再步行接近建筑；礼拜及其他教会活动优先于观光。"
+        ],
+        [
+          "入内前先观察建筑",
+          "从入口方向观察朴素外墙，并对比山墙上的尖拱开口与侧墙的平顶窗。高地历史记录将其描述为经过多个时期改动的老教堂，不宜把整座建筑说成某一年原封不动保留下来的作品。南北两侧的翼部使平面呈十字形。"
+        ],
+        [
+          "寻找 Groat 家族的关联",
+          "苏格兰教堂信托列出门厅中的 John de Groat 纪念石，日期为 1568 年。若室内开放，可围绕这件实物参观，并遵守拍摄要求。高地历史记录还提及 Groat 家族纪念物。它们属于教堂本身的历史，不应与现代约翰奥格罗茨路标混为一谈。"
+        ],
+        [
+          "简短而尊重现场的参观顺序",
+          "先从入口通道看外观，为其他访客让路。只有在开门且告示允许时入内，留意门厅纪念石，再回到室外理解十字形建筑布局。可从入口方向将塔楼与教堂墓园纳入画面，不攀墙，也不站在墓地上取景。最后沿访客通道离开。"
+        ],
+        [
+          "季节安排与设施边界",
+          "堂区与教堂信托都说明室内访客季为复活节至十月，但每天的具体时段不同。若行程必须进入室内，应优先查堂区当前公告或联系堂区。2026 年 9 月开放日资料曾列出道路对面礼堂的厕所与茶点，那是活动安排，不能据此保证日常随时供应。"
+        ]
+      ],
+      "faq": [
+        [
+          "冬季也能进入教堂吗？",
+          "堂区公布的访客季是复活节至十月，不能默认冬季照常开放室内。若入内是此行重点，请提前联系堂区。"
+        ],
+        [
+          "礼拜期间可以参观吗？",
+          "这里仍是礼拜场所。先查堂区活动安排，将观光排在礼拜以外，不要为了拍照打断正在进行的礼拜。"
+        ],
+        [
+          "入口没有台阶吗？",
+          "堂区说明入口通道较宽、坡度较缓，但前门有两级台阶。出行前应向堂区确认个人所需的通行安排。"
+        ],
+        [
+          "车停在哪里？",
+          "堂区列有教堂旁的路边停车位置，以及马路对面礼堂的额外停车位。以当前标识为准，不阻碍交通或大门。"
+        ],
+        [
+          "室内最值得留意哪件历史物品？",
+          "教堂信托列有门厅中的 John de Groat 纪念石，日期为 1568 年。是否能看到，取决于当天教堂及对应区域的开放情况。"
+        ],
+        [
+          "厕所和茶点随时都有吗？",
+          "2026 年 9 月开放日曾在礼堂提供这些设施，但活动资料不能证明日常开放。如果行程依赖这些设施，请先问堂区。"
+        ],
+        [
+          "为什么不同网站的开放时间不同？",
+          "两处资料都说是季节性参观，但每天的时段并不一致。对时间敏感的行程，应以堂区当前信息和现场告示核对，不要只依赖旧目录。"
+        ],
+        [
+          "到教堂需要搭轮渡吗？",
+          "不需要。卡尼斯贝位于凯斯内斯大陆一侧的 A836 沿线，是约翰奥格罗茨附近的公路停靠点，与奥克尼渡轮行程分开安排。"
+        ]
+      ]
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Canisbay_Church_-_geograph.org.uk_-_6869443.jpg",
+      "credit": "Tim Heaton / Geograph",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "captionEn": "Canisbay Church, photographed on 3 June 2021.",
+      "captionZh": "卡尼斯贝教堂，拍摄于 2021 年 6 月 3 日。",
+      "path": "/nearby/canisbay-church.jpg",
+      "width": 2309,
+      "height": 1732
+    },
+    "checkedAt": "2026-12-11"
+  },
+  {
+    "slug": "st-magnus-cathedral",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=St+Magnus+Cathedral%2C+Broad+Street%2C+Kirkwall+KW15+1DH",
+    "sources": [
+      {
+        "labelEn": "Orkney Islands Council Museums — cathedral visits and access",
+        "labelZh": "奥克尼群岛议会博物馆网站：大教堂参观与通行",
+        "url": "https://orkneymuseums.co.uk/our-museums/st-magnus-cathedral/"
+      },
+      {
+        "labelEn": "Orkney Islands Council Museums — cathedral tours",
+        "labelZh": "奥克尼群岛议会博物馆网站：大教堂导览",
+        "url": "https://orkneymuseums.co.uk/st-magnus-cathedral-tours/"
+      },
+      {
+        "labelEn": "Orkney Islands Council Museums — archaeology and the Magnus reliquary",
+        "labelZh": "奥克尼群岛议会博物馆网站：考古藏品与马格努斯圣物匣",
+        "url": "https://orkneymuseums.co.uk/our-collections/archaeology/"
+      }
+    ],
+    "en": {
+      "name": "St Magnus Cathedral",
+      "description": "Plan a Kirkwall cathedral visit with the Broad Street entrance, step-free access, carved memorials and the difference between free entry and booked upper-level tours.",
+      "intro": "St Magnus Cathedral is a substantial town-centre stop on Orkney Mainland, separate from the palace ruins and museum nearby. Its red and yellow sandstone, rounded arches and memorials reward a slow circuit rather than a quick doorway photograph. It remains a place of worship, so let services and the custodians determine which spaces you can visit.",
+      "sections": [
+        [
+          "Start on Broad Street",
+          "Find the main west doors facing Broad Street in Kirkwall, postcode KW15 1DH. Look at the sandstone colours from outside before entering, then move away from the doorway so others can pass. For an exterior photograph, use the public approach facing the west front; keep entrances and pedestrian movement clear. Ask staff about current interior photography arrangements rather than assuming every area or event can be photographed."
+        ],
+        [
+          "Read the building as you walk",
+          "Begin with the nave arches and substantial round columns, then follow the available visitor route towards the choir aisles. The cathedral was founded in 1137 in honour of Magnus, Earl of Orkney, when the islands were part of Norway. Later memorials tell different stories: the carved gravestones use skulls, bones and hourglasses, while the HMS Royal Oak memorial connects the church to wartime remembrance. The museum collection records a reliquary found during 1919 cathedral work; the remains were reinterred in the cathedral."
+        ],
+        [
+          "Make access and tour plans separately",
+          "Ordinary cathedral entry is free, while upper-level guided tours have a separate charge and advance-booking requirement. Check the council museums website for the current calendar, lunch closure and service-related changes. For wheelchair access, the published approach is through the Bishop’s door on the south side. There are toilets, including an accessible cubicle, on the north side of the choir aisle. The historic interior has uneven floors, steps and dim areas; discuss individual access needs with the custodians before setting out."
+        ],
+        [
+          "Build a Kirkwall visit around it",
+          "Choose the cathedral for architecture and remembrance, then treat the Orkney Museum and palace ruins as separate visits with their own access arrangements. If you are travelling from John o’ Groats, first arrange the crossing to Orkney and onward ground transport to Kirkwall. An island sightseeing plan needs its own return connection; this page does not supply a ferry timetable. Leave room to change the order of your town stops if the cathedral is being used for a ceremony."
+        ]
+      ],
+      "faq": [
+        [
+          "Which door is the normal visitor entrance?",
+          "Use the west-end main doors facing Broad Street. The building’s postcode is KW15 1DH; do not navigate to a different church or a palace entrance."
+        ],
+        [
+          "Do ordinary visits need a ticket?",
+          "The council museums page lists free ordinary entry without booking. Donations are welcome. Upper-level tours are a different activity, with a charge and booking conditions."
+        ],
+        [
+          "Can I visit on a winter Sunday?",
+          "The published winter pattern is Monday to Saturday from October to March. Do not assume Sunday tourist access; verify the current calendar and services before making a special journey."
+        ],
+        [
+          "How can I reach the interior without the main entrance steps?",
+          "The published wheelchair entrance is the Bishop’s door on the south side. Contact the custodians about assistance and which parts of the interior meet your needs."
+        ],
+        [
+          "Where are the visitor toilets?",
+          "The council lists public toilets on the north side of the choir aisle, including an accessible cubicle. Check with staff if a service or closure affects access."
+        ],
+        [
+          "Can children join an upper-level tour?",
+          "The current official tour page sets a minimum age of 12 and requires advance booking. Ask about the route and any physical requirements before reserving; ordinary entry does not include this tour."
+        ],
+        [
+          "Could a ceremony prevent sightseeing?",
+          "Yes. Weddings or funerals can temporarily close the cathedral to visitors. Check notices, keep quiet around worship and be prepared to return later rather than treating free entry as guaranteed access."
+        ],
+        [
+          "What should I look at if I only have a short stop?",
+          "Choose the sandstone west front, nave arches and a small number of memorials, following staff guidance. This is a suggested focus, not a timed tour or a promise that every aisle is open."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "圣马格努斯大教堂",
+      "description": "圣马格努斯大教堂参观指南：柯克沃尔Broad Street入口、轮椅通行、雕刻纪念碑，以及免费普通入场与预约高层导览的区别。",
+      "intro": "圣马格努斯大教堂位于奥克尼主岛的柯克沃尔镇中心，与附近的宫殿遗址和博物馆是不同参观点。红黄砂岩、圆拱和纪念碑适合慢慢观察，不必只在门口拍一张照片。这里仍有宗教用途，实际可参观的空间以礼拜安排和管理员指引为准。",
+      "sections": [
+        [
+          "从Broad Street开始",
+          "普通入口是面向Broad Street的西端大门，邮编KW15 1DH。入内前可先在外面观察砂岩颜色，随后让开门口，方便其他人通行。拍外观可在面向西立面的公共通道取景，避免挡住入口和人行空间。室内拍照安排应询问工作人员，不要假设每个区域或活动都能拍摄。"
+        ],
+        [
+          "顺着建筑读历史",
+          "可先看中殿的圆拱与粗壮圆柱，再依当天开放的访客动线前往唱诗席廊。教堂始建于1137年，为纪念奥克尼伯爵马格努斯而建，当时群岛属于挪威。不同纪念物呈现后来的历史：雕刻墓碑上可见头骨、骨骼和沙漏，皇家橡树号纪念物则连接了教堂与战争追思。博物馆藏品资料记录了一只在1919年教堂工程中发现的圣物匣，相关遗骸后来重新安葬于教堂。"
+        ],
+        [
+          "把通行需求和导览分开安排",
+          "普通参观免费，高层导览则另行收费并要求提前预约。请查议会博物馆网站的现行日历、午间暂停和礼拜变动。公布的轮椅入口位于南侧Bishop’s door；北侧唱诗席廊有厕所，包括无障碍厕间。历史建筑内有不平地面、台阶和较暗区域，若设备、照明或行动条件会影响游览，应先向管理员说明需求。"
+        ],
+        [
+          "在柯克沃尔行程中的位置",
+          "可把教堂作为建筑与追思主题的一站，奥克尼博物馆和宫殿遗址则另查各自通行安排。从约翰奥格罗茨出发时，要先安排前往奥克尼的渡海交通，再确认到柯克沃尔的陆路接续。岛上行程也需要独立规划返程衔接，本页不提供轮渡班期。若教堂举行仪式，可调整镇内几个停靠点的顺序，不必把当天安排绑在单一入口时间上。"
+        ]
+      ],
+      "faq": [
+        [
+          "普通参观从哪个门进入？",
+          "走面向Broad Street的西端主门，建筑邮编为KW15 1DH。导航时不要误选其他教堂或邻近宫殿入口。"
+        ],
+        [
+          "普通参观需要门票吗？",
+          "议会博物馆页面列明普通入场免费，无需预约，欢迎捐款。高层导览是另外的活动，有收费和预约条件。"
+        ],
+        [
+          "冬季星期日能当旅游景点参观吗？",
+          "公布的冬季安排为10月至3月的星期一至星期六。不要默认星期日有旅游参观，专程前往前先核实现行日历和礼拜安排。"
+        ],
+        [
+          "轮椅怎样避开主入口台阶？",
+          "公布的轮椅入口是南侧Bishop’s door。请提前向管理员确认协助安排，以及室内哪些区域适合自己的通行需求。"
+        ],
+        [
+          "访客厕所在哪里？",
+          "议会资料列出的公共厕所在北侧唱诗席廊，包括无障碍厕间。如遇仪式或封闭，请向工作人员确认是否影响通行。"
+        ],
+        [
+          "孩子可以参加高层导览吗？",
+          "现行官方导览页规定参加者至少12岁，且须提前预约。预订前另问路线及身体条件要求；普通免费入场不包含这项导览。"
+        ],
+        [
+          "宗教仪式会影响参观吗？",
+          "会。婚礼或葬礼可能使教堂暂时停止游客参观。留意公告，在礼拜区域保持安静，并准备稍后再来；免费不代表任何时间都保证开放。"
+        ],
+        [
+          "时间有限时应看什么？",
+          "可先聚焦西立面砂岩、中殿圆拱及少量纪念物，遵循工作人员指引。这是取舍建议，不是定时导览，也不保证每条侧廊当天开放。"
+        ]
+      ]
+    },
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:St_Magnus_Cathedral_-_geograph.org.uk_-_7689815.jpg",
+      "credit": "N Chadwick / Geograph",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "captionEn": "St Magnus Cathedral and its graveyard, photographed 31 July 2022.",
+      "captionZh": "圣马格努斯大教堂与墓地，拍摄于2022年7月31日。",
+      "path": "/nearby/st-magnus-cathedral.jpg",
+      "width": 1024,
+      "height": 684
+    },
+    "checkedAt": "2026-12-11"
   }
 ]
