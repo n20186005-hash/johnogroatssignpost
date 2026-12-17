@@ -1,6 +1,10 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
 
 export default function Intro() {
+  const locale = useLocale();
+  const guide = (path: string) => (label: React.ReactNode) => (
+    <a className="underline" href={`/${locale}/${path}`}>{label}</a>
+  );
   const t = useTranslations('intro');
   const tOff = useTranslations('officialManagement');
   const messages = useMessages() as any;
@@ -49,7 +53,12 @@ export default function Intro() {
           className="text-lg leading-relaxed mb-12"
           style={{ color: 'var(--text-secondary)' }}
         >
-          {t('description')}
+          {t.rich('description', {
+            parking: guide('john-o-groats-parking'),
+            walk: guide('visit-john-o-groats'),
+            north: guide('nearby/dunnet-head'),
+            east: guide('nearby/duncansby-head'),
+          })}
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

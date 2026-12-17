@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "John o' Groats Signpost – Photos, Location & Free Visit Guide",
-    "description": "Visit the famous John o' Groats Signpost in Scotland. Find its exact location, photos, free entry details, parking tips and the distance to Land's End."
+    "title": "John o' Groats, Scotland | Signpost, Parking & Coastal Walks",
+    "description": "Find the John o' Groats signpost by the harbour, where to park and how far to walk for the sea stacks. Check which port to use for Orkney."
   },
   "header": {
     "home": "Home",
@@ -12,25 +12,25 @@
   },
   "hero": {
     "title": "John o' Groats Signpost: Location, Photos & Visitor Guide",
-    "subtitle": "Iconic Landmark - The Northeastern Tip of Mainland Britain",
+    "subtitle": "On the Caithness coast, beside John o’ Groats harbour",
     "rating": "4.5",
     "reviewCount": "8,335 reviews",
     "type": "Tourist Attraction · Scotland Must-Visit",
     "openMaps": "View Location"
   },
   "intro": {
-    "title": "Discover John o' Groats Signpost (Wick)",
-    "equivalence": "Welcome to John o' Groats Signpost, widely recognized as the iconic landmark of John o' Groats. Situated in the village of John o' Groats, near Wick in Highland, Scotland, United Kingdom, this destination marks the northeastern tip of mainland Britain and serves as a primary hub for travelers visiting the region.",
+    "title": "Where is the signpost in John o' Groats?",
+    "equivalence": "John o’ Groats is a village on Scotland’s north coast. The white signpost stands down by the harbour. If you reach the village shop and post office, keep going towards the sea and look for the main car park.",
     "cluster": "When visiting John o' Groats Signpost, visitors can easily explore surrounding historical landmarks and points of interest, including Duncansby Head and the Orkney Islands.",
     "breadcrumb": ["John o' Groats Signpost", "Wick", "Highland", "United Kingdom"],
-    "description": "John o' Groats Signpost is one of Scotland's most famous landmarks, standing at the north-eastern tip of mainland Britain. The current signpost — which records the traditional 874-mile (1,407 km) distance to Land's End in Cornwall — was installed in 1964 and is free to visit and photograph around the clock.\n\nThe signpost sits in the small village of John o' Groats near Wick, Highland, with stunning coastal views over the Pentland Firth and the Orkney Islands. Visitors come from around the world to take the classic photo, enjoy the dramatic scenery and explore Scotland's far north. If you want to reach the truly northernmost point of mainland Britain, continue a few miles west to Dunnet Head.",
+    "description": "Walk from the <parking>car park</parking> towards the pier for the classic Land’s End photo. For a <walk>short walk</walk>, turn right at the harbour and follow the shore. If your goal is the northernmost point of mainland Britain, head west to <north>Dunnet Head</north>. <east>Duncansby Head</east>, to the east, is the mainland’s north-eastern tip.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
         "The site is accessible year-round, with best conditions from May to September",
         "Weather can be unpredictable - bring warm clothing and waterproof gear",
         "Visit during sunrise or sunset for the most spectacular coastal views",
-        "Combine your visit with a trip to Orkney Islands via the ferry service",
+        "For Orkney, check the port on your ticket before setting out",
         "Check tide times if you plan to walk along the coastal paths"
       ]
     },
@@ -38,8 +38,8 @@
       "title": "What Makes It Special",
       "items": [
         "Iconic signpost marking the distance to Land's End (874 miles)",
-        "North-eastern extremity of mainland Britain and the traditional start/finish of the LEJOG route",
-        "Stunning coastal views of Pentland Firth and Orkney Islands",
+        "A harbour looking across the Pentland Firth towards Orkney",
+        "A shore path starting beside the red foghorn",
         "Rich history dating back to the 15th century",
         "Popular starting or ending point for end-to-end Britain journeys"
       ]
@@ -51,17 +51,17 @@
       {
         "id": "history",
         "title": "History & Significance of John o' Groats Signpost",
-        "content": "John o' Groats takes its name from Jan de Groot, a Dutchman who arrived in the area in the 15th century. He operated a ferry service across the Pentland Firth to Orkney, which was then part of Denmark-Norway. The name 'John o' Groats' is a Scottish corruption of 'Jan de Groot'.\n\nThe famous signpost that marks the distance to Land's End in Cornwall (874 miles/1,407 km) has become an enduring symbol of end-to-end journeys across Great Britain. The current signpost was installed in 1964, and because it stands in a public outdoor space it is free to visit and photograph at any time of day. Thousands of cyclists, walkers, and motorists have started or ended their epic journeys at this iconic spot."
+        "content": "The village name is traditionally linked to Jan de Groot, a ferryman who carried travellers across the Pentland Firth. Today, walkers and cyclists gather by the harbour sign to mark the end of a journey from Land’s End in Cornwall. The familiar 874 miles is a traditional distance. The roads and trails people follow vary."
       },
       {
         "id": "location",
-        "title": "Location of John o' Groats Signpost in Wick, Highland",
-        "content": "John o' Groats is located in the Highland council area of Scotland, at the northeastern tip of mainland Britain. The coordinates are approximately 58.6353° N, 3.0671° W.\n\nThe area sits on the Pentland Firth, a treacherous stretch of water that separates mainland Scotland from the Orkney Islands. The coastline features dramatic cliffs, sea stacks, and stunning oceanic views. Despite its remote location, John o' Groats is accessible by road (the A9 and A99) and has become a popular tourist destination."
+        "title": "Finding the harbour on a map",
+        "content": "Wick is the postal town in the address. For the landmark itself, search for John o’ Groats Signpost at 58.64404° N, 3.07002° W. The pin marks the spot for the photograph. Drivers should use the signed parking area before the waterfront."
       },
       {
         "id": "attractions",
         "title": "Landmarks & Attractions Around John o' Groats",
-        "content": "While the signpost is the main attraction, the John o' Groats area offers much more. The John o' Groats Ferry provides regular service to Orkney Islands, where visitors can explore ancient Neolithic sites like Skara Brae and the Ring of Brodgar.\n\nThe nearby Duncansby Head features some of the most dramatic coastal scenery in Scotland, with towering sea cliffs and seabird colonies. Wildlife enthusiasts can spot puffins, seals, and even orcas in the waters of the Pentland Firth. The area is also popular for northern lights viewing during winter months."
+        "content": "For a view of the tidal race, follow the shore to the seat at the Ness of Duncansby. The sea stacks are farther on, beyond the Bay of Sannick and the lighthouse approach. Allow time to walk back."
       },
       {
         "id": "culture",
@@ -71,7 +71,7 @@
       {
         "id": "legend",
         "title": "The Legend of Jan de Groot & the Eight-Door House",
-        "content": "Local legend holds that Jan de Groot, the Dutch ferryman who gave the village its name, built a remarkable eight-sided house beside the shore with a door in every wall. According to the story, his large family could never agree on who should sit at the head of the table, so he gave the house eight doors and eight tables — one entrance and one 'seat of honour' for each household — allowing everyone to arrive on equal footing. Truth or folklore, the tale perfectly captures the spirit of a man who preferred to build a solution rather than argue.\n\nToday the name 'John o' Groats' (a Scottish rendering of the Dutch Jan de Groot) is recognised around the world, and the ferry crossing between the mainland and Orkney still carries the old ferryman's name, keeping his story alive."
+        "content": "Local legend holds that Jan de Groot, the Dutch ferryman who gave the village its name, built a remarkable eight-sided house beside the shore with a door in every wall. According to the story, his large family could never agree on who should sit at the head of the table, so he gave the house eight doors and eight tables — one entrance and one 'seat of honour' for each household — allowing everyone to arrive on equal footing. Truth or folklore, the tale perfectly captures the spirit of a man who preferred to build a solution rather than argue."
       },
       {
         "id": "wildlife",
@@ -81,7 +81,7 @@
       {
         "id": "records",
         "title": "Fun Facts: Northernmost Point & the End-to-End Tradition",
-        "content": "Two facts help place John o' Groats accurately on the map of Britain. Although the village is often called the island's 'northernmost point', the true northernmost tip of mainland Britain is Dunnet Head on the Caithness coast a little to the west; John o' Groats is better described as the mainland's north-eastern extremity and the conventional start or finish of the famous Land's End to John o' Groats (LEJOG) journey. The signpost at the site still records 874 miles (about 1,407 km) to Land's End.\n\nFor more than a century this small settlement has punched far above its size, hosting charity challenges, round-Britain expeditions and countless personal milestones — an enduring tradition that shows no sign of slowing."
+        "content": "Land’s End to John o’ Groats is often shortened to LEJOG. Riders travelling in the opposite direction call it JOGLE. Both journeys use the village as a traditional endpoint, even though Dunnet Head lies farther north."
       }
     ]
   },
@@ -118,37 +118,37 @@
     "park": "Site Visit",
     "parkPrice": "Free admission, no entrance fee",
     "parking": "Parking",
-    "parkingPrice": "Paid parking available nearby (approximately £2-5 for 2 hours)",
+    "parkingPrice": "Check the harbour car park board for the current charge, payment method and time limit",
     "guided": "Guided Tours",
     "guidedPrice": "Self-guided visit. Guided tours may be available through local tour operators in Wick and Inverness."
   },
   "transport": {
     "title": "How to Get Here",
     "fromCenter": "From Wick Town Center",
-    "fromCenterDesc": "Drive about 25 miles (40 km) northeast from Wick via A99 road, approximately 35-40 minutes.",
+    "fromCenterDesc": "Follow the A99 north from Wick, then continue through the village towards the harbour.",
     "fromStation": "From Inverness",
     "fromStationDesc": "Drive about 110 miles (177 km) north via A9 and A99 roads, approximately 2.5-3 hours.",
     "fromAirport": "From Inverness Airport (INV)",
     "fromAirportDesc": "About 2.5-3 hours drive. Take A9 north, then A99 to John o' Groats.",
     "publicTransport": "Public Transport",
-    "publicTransportDesc": "Bus service available from Inverness and Wick. Train to Wick (Britain's northernmost railway station), then bus or taxi to John o' Groats.",
+    "publicTransportDesc": "If arriving by train at Wick, check the onward bus and the last return before leaving the station, or arrange a taxi.",
     "walking": "Walking or Cycling",
     "walkingDesc": "Popular starting/ending point for end-to-end Britain walks or cycles. The North Coast 500 route passes through John o' Groats.",
     "driving": "Driving & Parking",
     "drivingDesc": "Paid parking available at the site. The A99 road is scenic but can be narrow in places. Follow signs to 'John o' Groats' from Wick."
   },
   "route": {
-    "title": "Recommended Visit Route",
-    "overview": "John o' Groats Signpost is perfect for a 1-3 hour visit. We recommend arriving in the morning for the best light and fewer crowds. Plan about 1-2 hours to photograph the signpost, explore the coastal area, and visit the nearby attractions.",
+    "title": "From the signpost to the coast",
+    "overview": "For a short outing, retrace your steps from the first bay. Walkhighlands allows 2½–3 hours for the full 8.5 km walk including the return. Leave extra daylight for stops.",
     "steps": [
-      "Start at the main car park near the signpost",
-      "Photograph the famous signpost with distance markers",
-      "Walk to the nearby coastal cliffs for stunning ocean views",
-      "Visit the John o' Groats Ferry terminal",
-      "Explore the small gift shops and café in the area",
-      "Drive or walk to Duncansby Head (1 mile away) for dramatic sea stacks",
-      "Consider taking the ferry to Orkney Islands (requires advance booking)",
-      "Continue along the North Coast 500 route to other Highland attractions"
+      "Check the parking time limit before leaving the car.",
+      "Walk past the white signpost towards the harbour.",
+      "Turn right at the red foghorn and look for two upright stone slabs.",
+      "Follow the surfaced path above the pebble beach. Turn back here for a short stroll.",
+      "For a longer outing, pass the gates and stream to reach the seat at the Ness of Duncansby.",
+      "Beyond the Bay of Sannick the ground climbs. Turn back if visibility is poor or the crossing is unsafe.",
+      "Stay well inland of the cliff edge. Follow the road towards the lighthouse and take the signed path on the right before it.",
+      "Enjoy the stacks from well back on the grass. Retrace the route to the harbour."
     ]
   },
   "photoSpots": {
@@ -164,7 +164,7 @@
       },
       {
         "name": "Duncansby Head Sea Stacks",
-        "desc": "Dramatic sea stacks and seabird colonies, 1 mile from the signpost"
+        "desc": "Take the signed path before the lighthouse for views of the stacks"
       },
       {
         "name": "Sunrise/Sunset Views",
@@ -370,7 +370,7 @@
     "items": [
       {
         "q": "Where is John o' Groats Signpost located?",
-        "a": "John o' Groats Signpost is located in the village of John o' Groats, near Wick (KW1 4YR), in Highland, Scotland, United Kingdom — at the northeastern tip of mainland Britain accessible by road."
+        "a": "Look for the white distance sign beside the harbour at KW1 4YR. A search for the village alone can leave you inland near the shops."
       },
       {
         "q": "Is John o' Groats Signpost free to visit?",
@@ -382,7 +382,7 @@
       },
       {
         "q": "How do I get to John o' Groats Signpost from Wick?",
-        "a": "Wick is about 25 miles (40 km) southwest of John o' Groats. Follow the A99 road northeast for approximately 35-40 minutes. Public buses also run from Wick and Inverness."
+        "a": "Follow the A99 north from Wick, then continue through the village towards the harbour."
       },
       {
         "q": "What is the best time to visit John o' Groats Signpost?",
@@ -390,11 +390,11 @@
       },
       {
         "q": "What landmarks are near John o' Groats Signpost?",
-        "a": "Nearby highlights include Duncansby Head and its dramatic sea stacks, the John o' Groats ferry to the Orkney Islands, and the North Coast 500 route."
+        "a": "Go east for the lighthouse and sea stacks at Duncansby Head, or west for Dunnet Head, the northernmost point of mainland Britain."
       },
       {
         "q": "Can I take a ferry from John o' Groats to the Orkney Islands?",
-        "a": "Yes. The John o' Groats Ferry provides seasonal passenger sailings to the Orkney Islands, while Pentland Ferries operates vehicle ferries from nearby Gills Bay. Please check current schedules before travelling."
+        "a": "Do not rely on old timetables for Burwick. For St Margaret’s Hope, Pentland Ferries sails from Gills Bay, four miles west of the village (KW1 4YB). For Stromness, use Scrabster. Check the operator’s sailing status and check-in deadline."
       }
     ]
   },
@@ -402,6 +402,9 @@
     "title": "Sources & References",
     "intro": "This visitor guide was independently researched and compiled using public information from official and reputable sources, including Google Maps listings, national tourism bodies and local authorities. We encourage readers to verify current details directly with the organisations listed below.",
     "items": [
+      {"name": "Pentland Ferries", "url": "https://pentlandferries.co.uk/directions/", "desc": "Directions to Gills Bay"},
+      {"name": "Orkney.com", "url": "https://www.orkney.com/plan/journey", "desc": "Compare departure ports for Orkney"},
+      {"name": "Walkhighlands", "url": "https://www.walkhighlands.co.uk/sutherland/duncansby-head.shtml", "desc": "Route map, terrain and walking time"},
       {
         "name": "VisitScotland - John o' Groats",
         "url": "https://www.visitscotland.com/places-to-go/highlands/john-o-groats",
@@ -510,28 +513,28 @@
   },
   "officialManagement": {
     "title": "About John o' Groats Signpost",
-    "text": "John o' Groats Signpost is one of Scotland's most famous landmarks, located at the northeastern tip of mainland Britain. This iconic signpost marks the traditional distance to Land's End in Cornwall, making it a popular destination for travelers completing the end-to-end journey of Great Britain.\n\nThe signpost is free to visit and photograph at any time, standing in a small village near Wick in Highland with stunning coastal views of the Pentland Firth and the Orkney Islands.\n\nFrom this north-eastern corner of mainland Britain, John o' Groats attracts visitors from around the world who come to photograph the famous signpost, enjoy the dramatic coastal scenery, and experience the unique atmosphere of Scotland's far north."
+    "text": "The signpost stands beside John o’ Groats harbour in Caithness. The landmark is free to photograph. Parking and local businesses have their own charges and opening arrangements."
   },
   "topics": {
     "visitJohnOGroats": {
-      "title": "Things to Do in John o' Groats",
+      "title": "Things to Do in John o’ Groats | Harbour & Coastal Walks",
       "breadcrumb": ["Home", "Things to Do in John o' Groats"],
-      "intro": "John o' Groats is more than a photo at the famous signpost. Sitting at the north-eastern tip of mainland Britain, the village is the gateway to dramatic coastal scenery, ferry trips to Orkney and the start (or finish) of the North Coast 500.",
+      "intro": "Choose a short walk from the signpost, a stop at the Ness of Duncansby or the full 8.5 km walk to the sea stacks and back.",
       "sections": [
         {
           "id": "signpost",
           "title": "Photograph the Famous Signpost",
-          "content": "The John o' Groats Signpost records the traditional 874-mile (1,407 km) distance to Land's End in Cornwall. The current signpost was installed in 1964 and is free to visit and photograph at any time, day or night."
+          "content": "From the main car park, walk towards the pier. The white sign makes a natural meeting point if some of your group want to stay by the shops while others follow the shore."
         },
         {
           "id": "duncansby",
           "title": "Duncansby Head & Sea Stacks",
-          "content": "About 1 mile (1.6 km) east of the signpost, Duncansby Head has some of the most dramatic cliffs in Scotland, with towering sea stacks and busy seabird colonies in spring and summer. A signed walking path leads from the car park."
+          "content": "Turn right by the harbour foghorn. The surfaced stretch above the shingle makes an easy place to turn back. Beyond the gates, look for the bench at the Ness of Duncansby. Continuing past the Bay of Sannick means crossing a stream and climbing onto exposed grass. For a shorter approach to the stacks, start near the lighthouse and follow the signed path south. Keep well back from cliff edges."
         },
         {
           "id": "orkney",
           "title": "Ferry to the Orkney Islands",
-          "content": "From Easter to autumn, passenger ferries run from John o' Groats to Burwick in South Orkney (about 40 minutes). Pentland Ferries also connects nearby Gills Bay to St Margaret's Hope. Book ahead in peak season."
+          "content": "Do not rely on old timetables for Burwick. For St Margaret’s Hope, Pentland Ferries sails from Gills Bay, four miles west of the village (KW1 4YB). For Stromness, use Scrabster. Check the operator’s sailing status and check-in deadline."
         },
         {
           "id": "nc500",
@@ -545,11 +548,11 @@
         }
       ],
       "faq": [
-        { "q": "Is John o' Groats worth visiting?", "a": "Yes. Even a short stop lets you photograph the famous signpost, walk to the Duncansby Head sea stacks and enjoy some of Scotland's most dramatic coastal views. Allow 1-3 hours for the village and viewpoints." },
-        { "q": "How long do you need at John o' Groats?", "a": "Plan 1-3 hours to photograph the signpost, explore the coastal path to Duncansby Head and visit the small village. Add a half day or more if you take the ferry to Orkney." },
-        { "q": "What is there to do near the signpost?", "a": "Besides the signpost itself, you can walk the coastal cliffs to Duncansby Head, watch seabirds and seals, take the Orkney ferry, or follow the North Coast 500 route to other Highland attractions." },
+        { "q": "Is John o' Groats worth visiting?", "a": "Yes, if you enjoy coastal scenery or want the end-to-end photograph. The harbour and pebble shore are close together, so you can enjoy both without tackling the cliffs." },
+        { "q": "How long do you need at John o' Groats?", "a": "Walkhighlands estimates 2½–3 hours for the 8.5 km return walk. If you have less than an hour, stay near the harbour and the surfaced shore path." },
+        { "q": "What is there to do near the signpost?", "a": "Watch the boats from the harbour or follow the coast to the Ness of Duncansby to see the tide race. The Ness is a useful turnaround before the steeper ground." },
         { "q": "Can you see the northern lights at John o' Groats?", "a": "Yes, on clear, dark winter nights the aurora is sometimes visible. There is little light pollution here, making it a good spot away from larger towns." },
-        { "q": "Is John o' Groats the northernmost point of Britain?", "a": "No. John o' Groats is the north-eastern extremity of mainland Britain. The true northernmost point of the mainland is Dunnet Head, a few miles to the west." },
+        { "q": "Is John o' Groats the northernmost point of Britain?", "a": "No. Dunnet Head is the northernmost point of mainland Britain. Duncansby Head is the north-eastern tip. John o’ Groats is the village between them." },
         { "q": "What is the distance from John o' Groats to Land's End?", "a": "The signpost marks 874 miles (about 1,407 km) to Land's End in Cornwall, the traditional end-to-end distance across Great Britain." }
       ],
       "relatedTitle": "More visitor guides",
@@ -558,40 +561,41 @@
     "parking": {
       "title": "John o' Groats Parking, Postcode & Directions",
       "breadcrumb": ["Home", "Parking & Directions"],
-      "intro": "The signpost has its own pay-and-display car park a short walk from the landmark. Use postcode KW1 4YR for sat-nav, and follow the A99 from Wick or the A9/A99 from Inverness.",
+      "intro": "Use KW1 4YR for John o’ Groats harbour. Find the main car park, check the tariff and walk to the signpost. Gills Bay ferry terminal has a different postcode.",
       "sections": [
         {
           "id": "carPark",
           "title": "Car Park at the Signpost",
-          "content": "A paid car park sits within a short walk of the signpost, with marked bays for cars and space for motorhomes and coaches. It can fill quickly on summer afternoons. Overnight parking rules follow local signage."
+          "content": "Check the tariff board even for a quick photo. Look for the payment method, maximum stay and any requirement to enter your registration. For the full coastal walk allow for the return, photo stops and the walk back to the car."
         },
         {
           "id": "postcode",
-          "title": "Postcode & What3Words",
-          "content": "For sat-nav, use John o' Groats, Wick KW1 4YR. The Plus Code is JWVH+JX Wick. The site is well signed from the A99, so following the 'John o' Groats' signs is the easiest approach."
+          "title": "Harbour and ferry postcodes",
+          "content": "KW1 4YR takes you to the harbour area. Follow the parking signs rather than driving towards the pin on the pier. If your booking says Gills Bay, use KW1 4YB for the terminal instead."
         },
         {
           "id": "fromWick",
           "title": "Directions from Wick",
-          "content": "Wick is about 25 miles (40 km) south-west. Follow the A99 north-east for roughly 35-40 minutes. Buses and taxis also connect Wick (Britain's northernmost railway station) to John o' Groats."
+          "content": "Follow the A99 north from Wick, then continue through the village towards the harbour."
         },
         {
           "id": "fromInverness",
           "title": "Directions from Inverness",
-          "content": "From Inverness, drive about 110 miles (177 km) north via the A9 and A99, around 2.5-3 hours. Inverness also has the nearest airport (INV) and a direct railway line to Wick."
+          "content": "Take the A9 north and join the A99 at Latheron for Wick. Stay on the A99 through Wick towards John o’ Groats."
         },
         {
           "id": "ev",
           "title": "EV Charging & Fuel",
-          "content": "Charging and fuel are limited right at John o' Groats; the nearest options are along the A99 towards Wick or Thurso. Arrive with a full tank or a topped-up battery, especially out of season."
+          "content": "Check a live charging map for connector type and availability. Choose a backup stop before leaving Wick if you need a charge for the return."
         }
       ],
       "faq": [
         { "q": "Is there parking at John o' Groats Signpost?", "a": "Yes. A paid car park is a short walk from the signpost. Spaces can fill on summer afternoons, so arriving early helps." },
         { "q": "What is the postcode for John o' Groats?", "a": "Use John o' Groats, Wick KW1 4YR for sat-nav. The Google Maps Plus Code is JWVH+JX Wick." },
-        { "q": "How do I get to John o' Groats from Wick?", "a": "Follow the A99 north-east from Wick for about 25 miles (40 km), roughly 35-40 minutes by car. Buses and taxis also run the route." },
-        { "q": "Is there EV charging at John o' Groats?", "a": "Public EV charging is limited at the site itself; the nearest chargers are along the A99 towards Wick or Thurso. Plan to arrive charged." },
-        { "q": "Can motorhomes and coaches park at the signpost?", "a": "Yes, the car park has space for larger vehicles, but always follow the on-site signage for bays and any overnight-parking rules." }
+        { "q": "How do I get to John o' Groats from Wick?", "a": "Follow the A99 north from Wick, then continue through the village towards the harbour." },
+        { "q": "Is there EV charging at John o' Groats?", "a": "Check live charger status before relying on a village stop. A parking space alone does not guarantee an available charging point." },
+        { "q": "Can motorhomes and coaches park at the signpost?", "a": "Yes, the car park has space for larger vehicles, but always follow the on-site signage for bays and any overnight-parking rules." },
+        {"q": "Can I leave the car here for an Orkney sailing?", "a": "Check the port first. The harbour car park is four miles from Gills Bay. For foot passenger parking, check the arrangements at your departure terminal before travelling."}
       ],
       "relatedTitle": "More visitor guides",
       "relatedNote": "Practical guides for planning your trip to John o' Groats."
